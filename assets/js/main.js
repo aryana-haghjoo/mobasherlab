@@ -161,3 +161,96 @@
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* ---------- Explore orbit: section circles slowly orbiting the centre ---------- */
+(function () {
+  var orbit = document.getElementById('orbit');
+  if (!orbit) return;
+  var nodes = Array.prototype.slice.call(orbit.querySelectorAll('.orbit-node'));
+  var svg = orbit.querySelector('.orbit-lines');
+  var ring = orbit.querySelector('.orbit-ring');
+  var NS = 'http://www.w3.org/2000/svg';
+  var lines = nodes.map(function () { var l = document.createElementNS(NS, 'line'); svg.appendChild(l); return l; });
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var mobile = window.matchMedia('(max-width: 760px)');
+  var DEG_PER_SEC = 360 / 240;           // one full turn every four minutes
+  var offset = -90, last = 0, paused = false, visible = true, raf = 0;
+
+  function place() {
+    if (mobile.matches) {
+      nodes.forEach(function (n) { n.style.left = ''; n.style.top = ''; });
+      return;
+    }
+    var w = orbit.clientWidth, h = orbit.clientHeight, cx = w / 2, cy = h / 2;
+    var r = Math.min(cx, cy) - 70;
+    ring.style.width = ring.style.height = (2 * r) + 'px';
+    var rc = 100;                        // radius of the centre circle
+    nodes.forEach(function (n, i) {
+      var a = (offset + i * 360 / nodes.length) * Math.PI / 180;
+      var x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
+      n.style.left = (x - n.offsetWidth / 2) + 'px';
+      n.style.top = (y - n.offsetHeight / 2) + 'px';
+      var rn = n.offsetWidth / 2, l = lines[i];
+      l.setAttribute('x1', cx + rc * Math.cos(a)); l.setAttribute('y1', cy + rc * Math.sin(a));
+      l.setAttribute('x2', x - rn * Math.cos(a));  l.setAttribute('y2', y - rn * Math.sin(a));
+    });
+  }
+  function tick(t) {
+    if (last) offset += (t - last) / 1000 * DEG_PER_SEC;
+    last = t;
+    place();
+    raf = requestAnimationFrame(tick);
+  }
+  function update() {
+    var run = !still.matches && !mobile.matches && !paused && visible && !document.hidden;
+    if (run && !raf) { last = 0; raf = requestAnimationFrame(tick); }
+    if (!run && raf) { cancelAnimationFrame(raf); raf = 0; }
+    if (!run) place();
+  }
+  orbit.addEventListener('mouseenter', function () { paused = true; update(); });
+  orbit.addEventListener('mouseleave', function () { paused = false; update(); });
+  orbit.addEventListener('focusin', function () { paused = true; update(); });
+  orbit.addEventListener('focusout', function () { paused = false; update(); });
+  document.addEventListener('visibilitychange', update);
+  window.addEventListener('resize', place);
+  [still, mobile].forEach(function (m) { (m.addEventListener ? m.addEventListener('change', update) : m.addListener(update)); });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { visible = e[0].isIntersecting; update(); }).observe(orbit);
+  }
+  place();
+  update();
+})();
+
+/* ---------- Hero redshift strip: emission lines stretched by cosmic expansion ---------- */
+(function () {
+  var bar = document.getElementById('zBar');
+  if (!bar) return;
+  var lines = Array.prototype.slice.call(bar.querySelectorAll('.zline'));
+  var zVal = document.getElementById('zVal'), zAgo = document.getElementById('zAgo');
+  var LMIN = 0.35, LMAX = 2.5, ZMAX = 7;
+  // flat LCDM, H0 = 70, Om = 0.3: age of the universe at redshift z, in Gyr
+  var tH = 977.8 / 70, OL = 0.7, OM = 0.3;
+  function age(z) { return 2 / (3 * Math.sqrt(OL)) * tH * Math.asinh(Math.sqrt(OL / OM) * Math.pow(1 + z, -1.5)); }
+  var T0 = age(0);
+  function show(z) {
+    lines.forEach(function (l) {
+      var obs = parseFloat(l.dataset.rest) * (1 + z), f = (obs - LMIN) / (LMAX - LMIN);
+      l.style.left = (f * 100) + '%';
+      l.style.opacity = (f < 0 || f > 1) ? 0 : '';
+    });
+    zVal.textContent = 'z = ' + z.toFixed(2);
+    var lb = T0 - age(z);
+    zAgo.textContent = z < 0.005 ? 'light emitted today' : 'light left ' + lb.toFixed(1) + ' billion years ago';
+  }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { show(2); return; }
+  var PERIOD = 16000, HOLD = 2500, start = 0;
+  function tick(t) {
+    if (!start) start = t;
+    var e = (t - start) % (PERIOD + HOLD);
+    var s = Math.min(e / PERIOD, 1);
+    show(Math.pow(1 + ZMAX, s) - 1);   // equal steps in log(1+z)
+    requestAnimationFrame(tick);
+  }
+  show(0);
+  requestAnimationFrame(tick);
+})();
