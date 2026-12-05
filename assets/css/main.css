@@ -871,6 +871,7 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
   background: radial-gradient(circle at 30% 30%, rgba(230,181,74,.22), rgba(45,108,223,.18));
   border: 1px solid var(--line-strong);
 }
+.avatar { object-fit: cover; padding: 0; }
 .mini h3 { font-size: 1.08rem; }
 .mini p { font-size: .84rem; color: var(--bone-dim); }
 
