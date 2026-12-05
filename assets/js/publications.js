@@ -7,7 +7,7 @@
      Matched against ADS "Surname, Given" on surname + first initial.
      Add new members here. */
   var GROUP_AUTHORS = [
-    'Mobasher, B', 'Rezaee, S', 'Taamoli, S', 'Shamyati, S', 'Hadi, A',
+    'Mobasher, B', 'Rezaee, S', 'Taamoli, S', 'Hadi, A',
     'Haghjoo, A', 'Sanford, K', 'Hatamnia, H', 'Henson, L', 'Reyes, A',
     'Shahidi, A', 'Nayyeri, H', 'Hemmati, S', 'Chartab, N', 'Sattari, Z',
     'DeGroot, L', 'de Groot, L', 'Jafariyazani, M', 'Pagul, A', 'Hannon, S',
