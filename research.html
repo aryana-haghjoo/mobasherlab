@@ -313,6 +313,10 @@
         <div class="prose">
           <p>Self-organizing maps (SOMs) reduce high-dimensional galaxy spectral energy distributions to a map that keeps their structure, so the spectroscopic properties of galaxies can be predicted from photometry alone. We trained SOMs on CANDELS photometry and projected Keck/MOSDEF spectroscopy onto the manifold at z&nbsp;~&nbsp;1.5 and z&nbsp;~&nbsp;2.2.</p>
         </div>
+        <figure class="figure" style="max-width:640px;margin-inline:auto">
+          <div class="fig-img" data-zoom><img src="assets/img/research/sed-som.webp" width="1400" height="1391" alt="A grid of small spectral energy distributions, one per cell of a self-organizing map, showing SED shapes changing smoothly across the map" loading="lazy"></div>
+          <figcaption><b>Galaxy SEDs laid out on a self-organizing map.</b> Each cell holds galaxies with similar spectral energy distributions, so SED shapes change smoothly from cell to cell. Grey: the CANDELS training set; purple: star-forming galaxies from MOSDEF; cyan: MOSDEF AGN, at 1.37&nbsp;&lt;&nbsp;z&nbsp;&lt;&nbsp;1.7 (Sanjaripour et al. 2024).</figcaption>
+        </figure>
         <div class="cols">
           <div><h4>Findings</h4><ul>
             <li>AGN occupy more massive, less dusty regions of the map, consistent with known selection biases</li>
@@ -336,6 +340,10 @@
         <div class="prose">
           <p>Active galactic nuclei in dwarf galaxies trace the seeds of supermassive black holes, but they are hard to find: they are faint, their hosts are metal-poor, and star formation can mimic or hide their signatures. Each selection method (emission-line BPT diagrams, broad lines, X-rays, variability, WISE colors) has its own biases. We trained a 51&nbsp;×&nbsp;51 SOM on nine-band photometry, from the near-UV to the mid-infrared, of 30,344 dwarf galaxies (z&nbsp;&lt;&nbsp;0.055, M<sub>*</sub>&nbsp;&lt;&nbsp;10<sup>9.5</sup>&nbsp;M<sub>&#9737;</sub>) from the NASA-Sloan Atlas, and mapped 438 known dwarf AGN onto it.</p>
         </div>
+        <figure class="figure" style="max-width:600px;margin-inline:auto">
+          <div class="fig-img" data-zoom><img src="assets/img/research/dwarf-agn-wise.webp" width="1200" height="1036" alt="A self-organizing map of dwarf galaxies color-coded by stellar mass, with known dwarf AGN marked and WISE-selected AGN forming two clumps" loading="lazy"></div>
+          <figcaption><b>Where WISE-selected dwarf AGN land on the map.</b> Cells are colored by the median stellar mass of the dwarf galaxies in them; cyan points are dwarf AGN found by any method, and pink squares mark those selected by WISE colors. The WISE AGN split into two clumps: a redder, AGN-like group (left) and a bluer, starburst-like group (right) that likely includes contaminants (Sanjaripour et al. 2025).</figcaption>
+        </figure>
         <div class="cols">
           <div><h4>Findings</h4><ul>
             <li>AGN found by different methods occupy distinct, partly overlapping regions of SED space, revealing selection biases tied to host properties</li>
@@ -358,6 +366,10 @@
         <div class="prose">
           <p>Before a transformer can learn from images, the images must be cut into tokens, and that choice shapes what the model learns. In collaboration with the Harvard AstroAI team, we compared four tokenization strategies (Affine, AIM, JetFormer and VQ-VAE) within one transformer framework, training on 640,000 galaxy images from the DESI Legacy Survey with a shared AstroPT backbone. Each was scored on how well it reconstructs images and how well its representations predict independently measured physical properties of galaxies.</p>
         </div>
+        <figure class="figure">
+          <div class="fig-img" data-zoom><img src="assets/img/research/tokenizer-reconstructions.webp" width="1600" height="811" alt="Input galaxy images and their reconstructions for four tokenizers: Affine, AIM, JetFormer and VQ-VAE" loading="lazy"></div>
+          <figcaption><b>Four ways to turn a galaxy into tokens.</b> Input images (top) and the reconstructions produced through each tokenizer with the same AstroPT transformer backbone (bottom). Affine and AIM images are shown in their patch-wise normalized form; JetFormer reproduces the input most faithfully, while VQ-VAE gives a smoother image but the most useful representations of physical properties (Sanjaripour et al. 2026).</figcaption>
+        </figure>
         <div class="cols">
           <div><h4>Findings</h4><ul>
             <li>The flow-based JetFormer reconstructs images best, while VQ-VAE gives the strongest probes of physical properties</li>
