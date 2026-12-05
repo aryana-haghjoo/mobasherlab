@@ -45,7 +45,7 @@ python3 scripts/sync_layout.py
 which copies them into every other page and highlights the current page's menu
 link.
 
-**After editing `main.css` or `main.js`**, bump the `?v=20261204` date on their
+**After editing `main.css` or `main.js`**, bump the `?v=20261205` date on their
 `<link>`/`<script>` tags (a find-and-replace across `*.html`) so browsers fetch
 the new version instead of a cached copy.
 
@@ -109,7 +109,8 @@ the CV into the published folders.
 
 ## Credits
 
-Home-page background: JWST image of SMACS 0723 (NASA, ESA, CSA, STScI). Survey
+Site background: the Hubble Ultra Deep Field (ESA/Hubble heic0406a; NASA, ESA,
+S. Beckwith (STScI) and the HUDF Team), which Bahram worked on at STScI. Survey
 and research figures are from the group's papers and the survey teams credited
 on each page. This version is a redesign of the earlier group site,
 [srezaeeucr/groupwebsite](https://github.com/srezaeeucr/groupwebsite).
