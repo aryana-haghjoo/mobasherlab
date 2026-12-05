@@ -314,22 +314,28 @@ h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.25; }
   animation: rise 1s ease .4s both;
 }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; animation: rise 1s ease .55s both; }
-.spectrum-line {
+.sfh-line {
   display: block;
-  width: min(420px, 80%);
+  width: min(440px, 85%);
+  height: auto;
   margin-bottom: 1.4rem;
-  opacity: .7;
+  overflow: visible;
   animation: rise 1s ease .05s both;
 }
-.spectrum-line path {
+.sfh-curve {
   fill: none;
   stroke: var(--gold);
-  stroke-width: 1.3;
+  stroke-width: 1.4;
   stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: .85;
   stroke-dasharray: 1600;
   stroke-dashoffset: 0;
   animation: draw 3.2s ease .3s both;
 }
+.sfh-axis { stroke: var(--line-strong); stroke-width: 1; }
+.sfh-peak { fill: var(--gold-bright); animation: rise .8s ease 2.2s both; }
+.sfh-label { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; fill: var(--bone-dim); }
 @keyframes draw { from { stroke-dashoffset: 1600; } to { stroke-dashoffset: 0; } }
 @keyframes rise {
   from { opacity: 0; transform: translateY(16px); }
