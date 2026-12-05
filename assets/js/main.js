@@ -77,6 +77,17 @@
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  /* ---- Anchor offset: land sections just below the fixed header + sticky subnav ---- */
+  var subnav = document.querySelector('.subnav');
+  if (subnav) {
+    var setPad = function () {
+      var top = parseFloat(getComputedStyle(subnav).top) || 0;
+      document.documentElement.style.scrollPaddingTop = (top + subnav.offsetHeight) + 'px';
+    };
+    setPad();
+    window.addEventListener('resize', setPad);
+  }
+
   /* ---- In-page sub-navigation scroll-spy ---- */
   var subLinks = document.querySelectorAll('.subnav a[href^="#"]');
   if (subLinks.length && 'IntersectionObserver' in window) {
