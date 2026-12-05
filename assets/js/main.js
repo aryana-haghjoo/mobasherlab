@@ -99,7 +99,17 @@
           subLinks.forEach(function (a) { a.classList.remove('is-active'); });
           var a = map[en.target.id];
           a.classList.add('is-active');
-          a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+          // Scroll only the subnav strip sideways. scrollIntoView would also
+          // scroll the page (it honours scroll-padding-top, which the sticky
+          // subnav sits inside), making the page jump while scrolling.
+          var ul = a.closest('ul');
+          if (ul && ul.scrollWidth > ul.clientWidth) {
+            ul.scrollTo({
+              left: ul.scrollLeft + a.getBoundingClientRect().left - ul.getBoundingClientRect().left
+                    - (ul.clientWidth - a.offsetWidth) / 2,
+              behavior: reduceMotion ? 'auto' : 'smooth'
+            });
+          }
         }
       });
     }, { rootMargin: '-30% 0px -60% 0px' });
