@@ -1,0 +1,1608 @@
+{
+ "source": "NASA ADS",
+ "query": "author:\"Mobasher, B\" property:refereed database:astronomy",
+ "updated": "2026-05-04",
+ "total": 426,
+ "papers": [
+  {
+   "bibcode": "2026MNRAS.548ag337A",
+   "title": "COSMOS-Web: estimating physical parameters of galaxies using Self-Organizing Maps",
+   "authors": "Abedini, Fatemeh; Gozaliasl, Ghassem; Zonoozi, Akram Hasani; et al.",
+   "first_author": "Abedini, Fatemeh",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ..1002...32L",
+   "title": "MOSDEF-3D: Keck/OSIRIS Maps of the Ionized Interstellar Medium in z ∼ 2 Galaxies",
+   "authors": "Lam, Natalie; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Lam, Natalie",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ..1000..308W",
+   "title": "The ALPINE-CRISTAL-JWST Survey: Chemical Abundance Comparison between the ISM and CGM of Main-sequence Galaxies at z = 4─6",
+   "authors": "Wang, Wuji; Faisst, Andreas L.; Finner, Kyle; et al.",
+   "first_author": "Wang, Wuji",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ..1001...82O",
+   "title": "Searching within Galaxies for the Earliest Signs of Quenching With Spatially Resolved Star Formation Histories in UVCANDELS Galaxies at z < 0.3",
+   "authors": "Olsen, Charlotte; Gawiser, Eric; Welker, Charlotte; et al.",
+   "first_author": "Olsen, Charlotte",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ..1000..225S",
+   "title": "Optical Spectroscopy of Dwarf Galaxies at z ∼ 0.15 in the COSMOS Field: Star Formation and Dust Properties",
+   "authors": "Sattari, Zahra; Kelson, Daniel D.; Mobasher, Bahram; et al.",
+   "first_author": "Sattari, Zahra",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026NatAs..10..573S",
+   "title": "An ultra-high-resolution map of (dark) matter",
+   "authors": "Scognamiglio, Diana; Leroy, Gavin; Harvey, David; et al.",
+   "first_author": "Scognamiglio, Diana",
+   "pub": "Nature Astronomy",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ...999L...6M",
+   "title": "A Morphology Catalog of Galaxies in CEERS: Evolution in the Size and Color Gradients of Galaxies Since Cosmic Dawn",
+   "authors": "McGrath, Elizabeth J.; Finkelstein, Steven L.; Barro, Guillermo; et al.",
+   "first_author": "McGrath, Elizabeth J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ...999..200F",
+   "title": "COSMOS-Web: Comprehensive Data Reduction for Wide-area JWST NIRCam Imaging",
+   "authors": "Franco, Maximilien; Casey, Caitlin M.; Koekemoer, Anton M.; et al.",
+   "first_author": "Franco, Maximilien",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026MNRAS.546f2250P",
+   "title": "Galaxy Zoo: Cosmic Dawn─morphological classifications for over 41 000 galaxies in the Euclid Deep Field North from the Hawaii Two-0 Cosmic Dawn survey",
+   "authors": "Pearson, James; Dickinson, Hugh; Serjeant, Stephen; et al.",
+   "first_author": "Pearson, James",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026A&A...707A.391S",
+   "title": "The stellar mass function of quiescent and star-forming galaxies and its dependence on morphology in COSMOS-Web",
+   "authors": "Shuntov, Marko; Ilbert, Olivier; Lagos, Claudia del P.; et al.",
+   "first_author": "Shuntov, Marko",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026A&A...708A.104E",
+   "title": "Euclid preparation: LXXXVI. Cosmic Dawn Survey: Evolution of the galaxy stellar mass function across 0.2 < z ≤ 6.5 measured over 10 square degrees",
+   "authors": "Euclid Collaboration; Zalesky, L.; Weaver, J. R.; et al.",
+   "first_author": "Euclid Collaboration",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJ...997..319T",
+   "title": "The ALPINE-CRISTAL-JWST Survey: Stellar and Nebular Dust Attenuation of Main-sequence Galaxies at z ∼ 4─6",
+   "authors": "Tsujita, Akiyoshi; Fujimoto, Seiji; Faisst, Andreas; et al.",
+   "first_author": "Tsujita, Akiyoshi",
+   "pub": "The Astrophysical Journal",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJS..282....6K",
+   "title": "COSMOS Spectroscopic Redshift Compilation (First Data Release): 488,000 Redshifts Encompassing Two Decades of Spectroscopy",
+   "authors": "Khostovan, Ali Ahmad; Kartaltepe, Jeyhan S.; Salvato, Mara; et al.",
+   "first_author": "Khostovan, Ali Ahmad",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026ApJS..282...19F",
+   "title": "The ALPINE-CRISTAL-JWST Survey: JWST/IFU Optical Observations for 18 Main-sequence Galaxies at z = 4─6",
+   "authors": "Faisst, A. L.; Fujimoto, S.; Tsujita, A.; et al.",
+   "first_author": "Faisst, A. L.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2025ApJ...995...21T",
+   "title": "Discovery of a Little Red Dot Candidate at z ≳ 10 in COSMOS-web Based on MIRI-NIRCam Selection",
+   "authors": "Tanaka, Takumi S.; Akins, Hollis B.; Harikane, Yuichi; et al.",
+   "first_author": "Tanaka, Takumi S.",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...704A.339S",
+   "title": "COSMOS2025: The COSMOS-Web galaxy catalog of photometry, morphology, redshifts, and physical parameters from JWST, HST, and ground-based imaging",
+   "authors": "Shuntov, Marko; Akins, Hollis B.; Paquereau, Louise; et al.",
+   "first_author": "Shuntov, Marko",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...703A.129G",
+   "title": "Brightest group galaxies in COSMOS-Web: Evolution of the size-mass relation since z = 3.7",
+   "authors": "Gozaliasl, Ghassem; Yang, Lilan; Kartaltepe, Jeyhan S.; et al.",
+   "first_author": "Gozaliasl, Ghassem",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...993..123A",
+   "title": "Machine Learning Classification of COSMOS2020 Galaxies: Quiescent versus Star-forming",
+   "authors": "Asadi, Vahid; Chartab, Nima; Zonoozi, Akram Hasani; et al.",
+   "first_author": "Asadi, Vahid",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...702A.206A",
+   "title": "The ALPINE-CRISTAL-JWST survey: Spatially resolved star formation relations at z ∼ 5",
+   "authors": "Accard, C.; Béthermin, M.; Boquien, M.; et al.",
+   "first_author": "Accard, C.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...992..138S",
+   "title": "Selection of Dwarf Galaxies Hosting Active Galactic Nuclei: A Measure of Bias and Contamination Using Unsupervised Machine Learning Techniques",
+   "authors": "Sanjaripour, Sogol; Aravindan, Archana; Canalizo, Gabriela; et al.",
+   "first_author": "Sanjaripour, Sogol",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...699A.336B",
+   "title": "CEERS: Possibly forging the first dust grains in the universe: A population of galaxies with spectroscopically derived extremely low dust attenuation (GELDA) at 4.0 < z ≲ 11.4",
+   "authors": "Burgarella, Denis; Buat, Véronique; Theulé, Patrice; et al.",
+   "first_author": "Burgarella, Denis",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...985..181G",
+   "title": "The Abundance and Properties of Barred Galaxies out to z ∼ 4 Using JWST CEERS Data",
+   "authors": "Guo, Yuchen; Jogee, Shardha; Wise, Eden; et al.",
+   "first_author": "Guo, Yuchen",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...986..148J",
+   "title": "Chemical Abundances of Early Quiescent Galaxies: New Observations and Modeling Impacts",
+   "authors": "Jafariyazani, Marziye; Newman, Andrew B.; Mobasher, Bahram; et al.",
+   "first_author": "Jafariyazani, Marziye",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...697A..16W",
+   "title": "Euclid: Early Release Observations ─ NISP-only sources and the search for luminous z = 6─8 galaxies",
+   "authors": "Weaver, J. R.; Taamoli, S.; McPartland, C. J. R.; et al.",
+   "first_author": "Weaver, J. R.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...697A...1E",
+   "title": "Euclid: I. Overview of the Euclid mission",
+   "authors": "Euclid Collaboration; Mellier, Y.; Abdurro'uf; et al.",
+   "first_author": "Euclid Collaboration",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...983L..32R",
+   "title": "Recent Star Formation in 0.5 < z < 1.5 Quiescent Galaxies",
+   "authors": "Rutkowski, Michael J.; Zabelle, Bonnabelle; Hagen, Tyler; et al.",
+   "first_author": "Rutkowski, Michael J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...983L...4F",
+   "title": "The Cosmic Evolution Early Release Science Survey (CEERS)",
+   "authors": "Finkelstein, Steven L.; Bagley, Micaela B.; Arrabal Haro, Pablo; et al.",
+   "first_author": "Finkelstein, Steven L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...695A.229E",
+   "title": "Euclid preparation: LXI. Cosmic Dawn Survey: 'Pre-launch' multiwavelength catalogues for Euclid Deep Field North and Euclid Deep Field Fornax",
+   "authors": "Euclid Collaboration; Zalesky, L.; McPartland, C. J. R.; et al.",
+   "first_author": "Euclid Collaboration",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025A&A...695A.259E",
+   "title": "Euclid preparation: LXIV. The Cosmic Dawn Survey (DAWN) of the Euclid Deep and Auxiliary Fields",
+   "authors": "Euclid Collaboration; McPartland, C. J. R.; Zalesky, L.; et al.",
+   "first_author": "Euclid Collaboration",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...979..193C",
+   "title": "CEERS: Increasing Scatter along the Star-forming Main Sequence Indicates Early Galaxies Form in Bursts",
+   "authors": "Cole, Justin W.; Papovich, Casey; Finkelstein, Steven L.; et al.",
+   "first_author": "Cole, Justin W.",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...980...74W",
+   "title": "The Lyman Continuum Escape Fraction of Star-forming Galaxies at 2.4 ≲ z ≲ 3.0 from UVCANDELS",
+   "authors": "Wang, Xin; Teplitz, Harry I.; Smith, Brent M.; et al.",
+   "first_author": "Wang, Xin",
+   "pub": "The Astrophysical Journal",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025NatAs...9..128L",
+   "title": "Strong spectral features from asymptotic giant branch stars in distant quiescent galaxies",
+   "authors": "Lu, Shiying; Daddi, Emanuele; Maraston, Claudia; et al.",
+   "first_author": "Lu, Shiying",
+   "pub": "Nature Astronomy",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2024ApJ...977..263T",
+   "title": "COSMOS2020: Disentangling the Role of Mass and Environment in Star Formation Activity of Galaxies at 0.4 < z < 4",
+   "authors": "Taamoli, Sina; Nezhad, Negin; Mobasher, Bahram; et al.",
+   "first_author": "Taamoli, Sina",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...977..202S",
+   "title": "The Application of Manifold Learning to a Selection of Different Galaxy Populations and Scaling Relation Analysis",
+   "authors": "Sanjaripour, Sogol; Hemmati, Shoubaneh; Mobasher, Bahram; et al.",
+   "first_author": "Sanjaripour, Sogol",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024A&A...691A..59L",
+   "title": "Physical properties of extreme emission-line galaxies at z ∼ 4─9 from the JWST CEERS survey",
+   "authors": "Llerena, M.; Amorín, R.; Pentericci, L.; et al.",
+   "first_author": "Llerena, M.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJS..275...17M",
+   "title": "UVCANDELS: Catalogs of Photometric Redshifts and Galaxy Physical Properties",
+   "authors": "Mehta, Vihang; Rafelski, Marc; Sunnquist, Ben; et al.",
+   "first_author": "Mehta, Vihang",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...975..187L",
+   "title": "Stacking and Analyzing MOSDEF Galaxies by Spectral Types: Implications for Dust Geometry and Galaxy Evolution",
+   "authors": "Lorenz, Brian; Kriek, Mariska; Shapley, Alice E.; et al.",
+   "first_author": "Lorenz, Brian",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024A&A...690A.315G",
+   "title": "COSMOS brightest group galaxies: III. Evolution of stellar ages",
+   "authors": "Gozaliasl, G.; Finoguenov, A.; Babul, A.; et al.",
+   "first_author": "Gozaliasl, G.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...973...23F",
+   "title": "Unveiling the Distant Universe: Characterizing z ≥ 9 Galaxies in the First Epoch of COSMOS-Web",
+   "authors": "Franco, Maximilien; Akins, Hollis B.; Casey, Caitlin M.; et al.",
+   "first_author": "Franco, Maximilien",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...972....8S",
+   "title": "The Ultraviolet Luminosity Function at 0.6 < z < 1 from UVCANDELS",
+   "authors": "Sun, Lei; Wang, Xin; Teplitz, Harry I.; et al.",
+   "first_author": "Sun, Lei",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024A&A...688A.106N",
+   "title": "Peering into cosmic reionization: Lyα visibility evolution from galaxies at z = 4.5-8.5 with JWST",
+   "authors": "Napolitano, L.; Pentericci, L.; Santini, P.; et al.",
+   "first_author": "Napolitano, L.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...970..188N",
+   "title": "UVCANDELS: The Role of Dust on the Stellar Mass─Size Relation of Disk Galaxies at 0.5 ≤ z ≤ 3.0",
+   "authors": "Nedkova, Kalina V.; Rafelski, Marc; Teplitz, Harry I.; et al.",
+   "first_author": "Nedkova, Kalina V.",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...971...21H",
+   "title": "Characterizing the Average Interstellar Medium Conditions of Galaxies at z ∼ 5.6─9 with Ultraviolet and Optical Nebular Lines",
+   "authors": "Hu, Weida; Papovich, Casey; Dickinson, Mark; et al.",
+   "first_author": "Hu, Weida",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024MNRAS.531.4560W",
+   "title": "The MOSDEF survey: properties of warm ionized outflows at z = 1.4-3.8",
+   "authors": "Weldon, Andrew; Reddy, Naveen A.; Coil, Alison L.; et al.",
+   "first_author": "Weldon, Andrew",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...969..103S",
+   "title": "Ly Halo Properties and Dust in the Circumgalactic Medium of z ∼ 2 Star-forming Galaxies",
+   "authors": "Song, Zhiyuan; Reddy, Naveen A.; Chen, Yuguang; et al.",
+   "first_author": "Song, Zhiyuan",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...970...61R",
+   "title": "CEERS: 7.7 μm PAH Star Formation Rate Calibration with JWST MIRI",
+   "authors": "Ronayne, Kaila; Papovich, Casey; Yang, Guang; et al.",
+   "first_author": "Ronayne, Kaila",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJS..273...10P",
+   "title": "Self-consistent Combined HST, K-band, and Spitzer Photometric Catalogs of the BUFFALO Survey Fields",
+   "authors": "Pagul, Amanda; Sánchez, F. Javier; Davidzon, Iary; et al.",
+   "first_author": "Pagul, Amanda",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...969L...2F",
+   "title": "The Complete CEERS Early Universe Galaxy Sample: A Surprisingly Slow Evolution of the Space Density of Bright Galaxies at z ∼ 8.5─14.5",
+   "authors": "Finkelstein, Steven L.; Leung, Gene C. K.; Bagley, Micaela B.; et al.",
+   "first_author": "Finkelstein, Steven L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...967...73J",
+   "title": "CEERS: Diversity of Lyα Emitters during the Epoch of Reionization",
+   "authors": "Jung, Intae; Finkelstein, Steven L.; Arrabal Haro, Pablo; et al.",
+   "first_author": "Jung, Intae",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...966...18T",
+   "title": "Large-scale Structures in COSMOS2020: Evolution of Star Formation Activity in Different Environments at 0.4 < z < 4",
+   "authors": "Taamoli, Sina; Mobasher, Bahram; Chartab, Nima; et al.",
+   "first_author": "Taamoli, Sina",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...965...98C",
+   "title": "COSMOS-Web: Intrinsically Luminous z ≳ 10 Galaxy Candidates Test Early Stellar Mass Assembly",
+   "authors": "Casey, Caitlin M.; Akins, Hollis B.; Shuntov, Marko; et al.",
+   "first_author": "Casey, Caitlin M.",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...962..176W",
+   "title": "Evolution of the Size─Mass Relation of Star-forming Galaxies Since z = 5.5 Revealed by CEERS",
+   "authors": "Ward, Ethan; de la Vega, Alexander; Mobasher, Bahram; et al.",
+   "first_author": "Ward, Ethan",
+   "pub": "The Astrophysical Journal",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2023MNRAS.526.2991H",
+   "title": "Star cluster classification using deep transfer learning with PHANGS-HST",
+   "authors": "Hannon, Stephen; Whitmore, Bradley C.; Lee, Janice C.; et al.",
+   "first_author": "Hannon, Stephen",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023MNRAS.526.1512R",
+   "title": "Exploring the correlation between Hα-to-UV ratio and burstiness for typical star-forming galaxies at z 2",
+   "authors": "Rezaee, Saeed; Reddy, Naveen A.; Topping, Michael W.; et al.",
+   "first_author": "Rezaee, Saeed",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJS..269...20W",
+   "title": "The Farmer: A Reproducible Profile-fitting Photometry Package for Deep Galaxy Surveys",
+   "authors": "Weaver, J. R.; Zalesky, L.; Kokorev, V.; et al.",
+   "first_author": "Weaver, J. R.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...955..106M",
+   "title": "UV-bright Star-forming Clumps and Their Host Galaxies in UVCANDELS at 0.5 ≤ z ≤ 1",
+   "authors": "Martin, Alec; Guo, Yicheng; Wang, Xin; et al.",
+   "first_author": "Martin, Alec",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...956...61A",
+   "title": "Two Massive, Compact, and Dust-obscured Candidate z ≃ 8 Galaxies Discovered by JWST",
+   "authors": "Akins, Hollis B.; Casey, Caitlin M.; Allen, Natalie; et al.",
+   "first_author": "Akins, Hollis B.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023A&A...677A.184W",
+   "title": "COSMOS2020: The galaxy stellar mass function. The assembly and star formation cessation of galaxies at 0.2< z ≤ 7.5",
+   "authors": "Weaver, J. R.; Davidzon, I.; Toft, S.; et al.",
+   "first_author": "Weaver, J. R.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...954...31C",
+   "title": "COSMOS-Web: An Overview of the JWST Cosmic Origins Survey",
+   "authors": "Casey, Caitlin M.; Kartaltepe, Jeyhan S.; Drakos, Nicole E.; et al.",
+   "first_author": "Casey, Caitlin M.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023MNRAS.523.5624W",
+   "title": "The MOSDEF-LRIS survey: detection of inflowing gas towards three star-forming galaxies at z 2",
+   "authors": "Weldon, Andrew; Reddy, Naveen A.; Topping, Michael W.; et al.",
+   "first_author": "Weldon, Andrew",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...952..110C",
+   "title": "Introducing the Texas Euclid Survey for Lyα (TESLA) Survey: Initial Study Correlating Galaxy Properties to Lyα Emission",
+   "authors": "Chávez Ortiz, Óscar A.; Finkelstein, Steven L.; Davis, Dustin; et al.",
+   "first_author": "Chávez Ortiz, Óscar A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...951...29L",
+   "title": "An Updated Dust-to-Star Geometry: Dust Attenuation Does Not Depend on Inclination in 1.3 ≤z ≤2.6 Star-forming Galaxies from MOSDEF",
+   "authors": "Lorenz, Brian; Kriek, Mariska; Shapley, Alice E.; et al.",
+   "first_author": "Lorenz, Brian",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...951..147S",
+   "title": "Fraction of Clumpy Star-forming Galaxies at 0.5 ≤ z ≤ 3 in UVCANDELS: Dependence on Stellar Mass and Environment",
+   "authors": "Sattari, Zahra; Mobasher, Bahram; Chartab, Nima; et al.",
+   "first_author": "Sattari, Zahra",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...951...56R",
+   "title": "The Impact of Star-formation-rate Surface Density on the Electron Density and Ionization Parameter of High-redshift Galaxies",
+   "authors": "Reddy, Naveen A.; Sanders, Ryan L.; Shapley, Alice E.; et al.",
+   "first_author": "Reddy, Naveen A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...951L..22A",
+   "title": "Spectroscopic Confirmation of CEERS NIRCam-selected Galaxies at z ≃ 8-10",
+   "authors": "Arrabal Haro, Pablo; Dickinson, Mark; Finkelstein, Steven L.; et al.",
+   "first_author": "Arrabal Haro, Pablo",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023AJ....165..248G",
+   "title": "COSMOS2020: Exploring the Dawn of Quenching for Massive Galaxies at 3 < z < 5 with a New Color-selection Method",
+   "authors": "Gould, Katriona M. L.; Brammer, Gabriel; Valentino, Francesco; et al.",
+   "first_author": "Gould, Katriona M. L.",
+   "pub": "The Astronomical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...947...17Z",
+   "title": "Investigating the Dominant Environmental Quenching Process in UVCANDELS/COSMOS Groups",
+   "authors": "Zabelle, Bonnabelle; Scarlata, Claudia; Mehta, Vihang; et al.",
+   "first_author": "Zabelle, Bonnabelle",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...945L..10G",
+   "title": "First Look at z > 1 Bars in the Rest-frame Near-infrared with JWST Early CEERS Imaging",
+   "authors": "Guo, Yuchen; Jogee, Shardha; Finkelstein, Steven L.; et al.",
+   "first_author": "Guo, Yuchen",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...946L..13F",
+   "title": "CEERS Key Paper. I. An Early Look into the First 500 Myr of Galaxy Formation with JWST",
+   "authors": "Finkelstein, Steven L.; Bagley, Micaela B.; Ferguson, Henry C.; et al.",
+   "first_author": "Finkelstein, Steven L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...944..217R",
+   "title": "A Broad-line Quasar with Unexplained Extreme Velocity Offsets: Post-shock Outflow?",
+   "authors": "Rusakov, Vadim; Steinhardt, Charles L.; Schramm, Malte; et al.",
+   "first_author": "Rusakov, Vadim",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...943L...9Z",
+   "title": "Dusty Starbursts Masquerading as Ultra-high Redshift Galaxies in JWST CEERS Observations",
+   "authors": "Zavala, Jorge A.; Buat, Véronique; Casey, Caitlin M.; et al.",
+   "first_author": "Zavala, Jorge A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...943..153B",
+   "title": "COSMOS2020: Identification of High-z Protocluster Candidates in COSMOS",
+   "authors": "Brinch, Malte; Greve, Thomas R.; Weaver, John R.; et al.",
+   "first_author": "Brinch, Malte",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...943...82S",
+   "title": "Cosmic Evolution of Gas and Star Formation",
+   "authors": "Scoville, Nick; Faisst, Andreas; Weaver, John; et al.",
+   "first_author": "Scoville, Nick",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...944..141P",
+   "title": "The Art of Measuring Physical Parameters in Galaxies: A Critical Assessment of Spectral Energy Distribution Fitting Techniques",
+   "authors": "Pacifici, Camilla; Iyer, Kartheik G.; Mobasher, Bahram; et al.",
+   "first_author": "Pacifici, Camilla",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...942...24S",
+   "title": "CO Emission, Molecular Gas, and Metallicity in Main-sequence Star-forming Galaxies at z ∼ 2.3",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Jones, Tucker; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...942...36K",
+   "title": "Optimized Photometric Redshifts for the Cosmic Assembly Near-infrared Deep Extragalactic Legacy Survey (CANDELS)",
+   "authors": "Kodra, Dritan; Andrews, Brett H.; Newman, Jeffrey A.; et al.",
+   "first_author": "Kodra, Dritan",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023ApJ...942...91C",
+   "title": "A Machine-learning Approach to Predict Missing Flux Densities in Multiband Galaxy Surveys",
+   "authors": "Chartab, Nima; Mobasher, Bahram; Cooray, Asantha R.; et al.",
+   "first_author": "Chartab, Nima",
+   "pub": "The Astrophysical Journal",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2023MNRAS.518.4214F",
+   "title": "The MOSDEF survey: probing resolved stellar populations at z 2 Using a new bayesian-defined morphology metric called patchiness",
+   "authors": "Fetherolf, Tara; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Fetherolf, Tara",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2022MNRAS.517.4405R",
+   "title": "The MOSDEF survey: a new view of a remarkable z = 1.89 merger",
+   "authors": "Runco, Jordan N.; Shapley, Alice E.; Kriek, Mariska; et al.",
+   "first_author": "Runco, Jordan N.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...940L..55F",
+   "title": "A Long Time Ago in a Galaxy Far, Far Away: A Candidate z ∼ 12 Galaxy in Early JWST CEERS Imaging",
+   "authors": "Finkelstein, Steven L.; Bagley, Micaela B.; Arrabal Haro, Pablo; et al.",
+   "first_author": "Finkelstein, Steven L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022MNRAS.517.4337R",
+   "title": "The MOSDEF survey: towards a complete census of the z 2.3 star-forming galaxy population",
+   "authors": "Runco, Jordan N.; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Runco, Jordan N.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...941..141H",
+   "title": "Deblending Galaxies with Generative Adversarial Networks",
+   "authors": "Hemmati, Shoubaneh; Huff, Eric; Nayyeri, Hooshang; et al.",
+   "first_author": "Hemmati, Shoubaneh",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022A&A...667A..65K",
+   "title": "COSMOS2020: UV-selected galaxies at z ≥ 7.5",
+   "authors": "Kauffmann, O. B.; Ilbert, O.; Weaver, J. R.; et al.",
+   "first_author": "Kauffmann, O. B.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022A&A...665A..34D",
+   "title": "COSMOS2020: Manifold learning to estimate physical parameters in large galaxy surveys",
+   "authors": "Davidzon, I.; Jegatheesan, K.; Ilbert, O.; et al.",
+   "first_author": "Davidzon, I.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022MNRAS.515..841W",
+   "title": "The MOSDEF-LRIS survey: connection between galactic-scale outflows and the properties of z 2 star-forming galaxies",
+   "authors": "Weldon, Andrew; Reddy, Naveen A.; Topping, Michael W.; et al.",
+   "first_author": "Weldon, Andrew",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022A&A...664A..61S",
+   "title": "COSMOS2020: Cosmic evolution of the stellar-to-halo mass relation for central and satellite galaxies up to z ∼ 5",
+   "authors": "Shuntov, M.; McCracken, H. J.; Gavazzi, R.; et al.",
+   "first_author": "Shuntov, M.",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022MNRAS.513.3871R",
+   "title": "Reconciling the results of the z 2 MOSDEF and KBSS-MOSFIRE Surveys",
+   "authors": "Runco, Jordan N.; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Runco, Jordan N.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...934...22S",
+   "title": "Implications of a Temperature-dependent Initial Mass Function. III. Mass Growth and Quiescence",
+   "authors": "Steinhardt, Charles L.; Sneppen, Albert; Hensley, Hagan; et al.",
+   "first_author": "Steinhardt, Charles L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022AJ....164...20E",
+   "title": "Kinematics and Metallicity of Red Giant Branch Stars in the Northeast Shelf of M31",
+   "authors": "Escala, Ivanna; Gilbert, Karoline M.; Fardal, Mark; et al.",
+   "first_author": "Escala, Ivanna",
+   "pub": "The Astronomical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...931...58S",
+   "title": "Implications of a Temperature-dependent Initial Mass Function. II. An Updated View of the Star-forming Main Sequence",
+   "authors": "Steinhardt, Charles L.; Sneppen, Albert; Mostafa, Basel; et al.",
+   "first_author": "Steinhardt, Charles L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022MNRAS.512.1294H",
+   "title": "H α morphologies of star clusters in 16 LEGUS galaxies: Constraints on H II region evolution time-scales",
+   "authors": "Hannon, Stephen; Lee, Janice C.; Whitmore, B. C.; et al.",
+   "first_author": "Hannon, Stephen",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...928...68S",
+   "title": "Infrared Spectral Energy Distributions and Dust Masses of Sub-solar Metallicity Galaxies at z 2.3",
+   "authors": "Shivaei, Irene; Popping, Gergö; Rieke, George; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...926...31R",
+   "title": "The Effects of Stellar Population and Gas Covering Fraction on the Emergent Lyα Emission of High-redshift Galaxies",
+   "authors": "Reddy, Naveen A.; Topping, Michael W.; Shapley, Alice E.; et al.",
+   "first_author": "Reddy, Naveen A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJ...926..145S",
+   "title": "The MOSFIRE Deep Evolution Field Survey: Implications of the Lack of Evolution in the Dust Attenuation-Mass Relation to z 2",
+   "authors": "Shapley, Alice E.; Sanders, Ryan L.; Salim, Samir; et al.",
+   "first_author": "Shapley, Alice E.",
+   "pub": "The Astrophysical Journal",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022A&A...658A.126E",
+   "title": "Euclid preparation. XVII. Cosmic Dawn Survey: Spitzer Space Telescope observations of the Euclid deep fields and calibration fields",
+   "authors": "Euclid Collaboration; Moneti, A.; McCracken, H. J.; et al.",
+   "first_author": "Euclid Collaboration",
+   "pub": "Astronomy and Astrophysics",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2022ApJS..258...11W",
+   "title": "COSMOS2020: A Panchromatic View of the Universe to z∼10 from Two Complementary Catalogs",
+   "authors": "Weaver, J. R.; Kauffmann, O. B.; Ilbert, O.; et al.",
+   "first_author": "Weaver, J. R.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2021MNRAS.508.1431F",
+   "title": "The MOSDEF survey: the dependence of H α-to-UV SFR ratios on SFR and size at z 2",
+   "authors": "Fetherolf, Tara; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Fetherolf, Tara",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJS..256...27P",
+   "title": "Hubble Frontier Field Clusters and Their Parallel Fields: Photometric and Photometric Redshift Catalogs",
+   "authors": "Pagul, A.; Sánchez, F. J.; Davidzon, I.; et al.",
+   "first_author": "Pagul, A.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJ...920...95D",
+   "title": "The MOSDEF-LRIS Survey: Probing the ISM/CGM Structure of Star-forming Galaxies at z 2 Using Rest-UV Spectroscopy",
+   "authors": "Du, Xinnan; Shapley, Alice E.; Topping, Michael W.; et al.",
+   "first_author": "Du, Xinnan",
+   "pub": "The Astrophysical Journal",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021MNRAS.506.1237T",
+   "title": "The MOSDEF survey: the mass-metallicity relationship and the existence of the FMR at z 1.5",
+   "authors": "Topping, Michael W.; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Topping, Michael W.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJS..256....9S",
+   "title": "Euclid Preparation. XIV. The Complete Calibration of the Color-Redshift Relation (C3R2) Survey: Data Release 3",
+   "authors": "Stanford, S. A.; Masters, D.; Darvish, B.; et al.",
+   "first_author": "Stanford, S. A.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJ...914...19S",
+   "title": "The MOSDEF Survey: The Evolution of the Mass-Metallicity Relation from z = 0 to z 3.3",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Jones, Tucker; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021MNRAS.502.2600R",
+   "title": "The MOSDEF survey: a comprehensive analysis of the rest-optical emission-line properties of z ∼ 2.3 star-forming galaxies",
+   "authors": "Runco, Jordan N.; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Runco, Jordan N.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJ...910...57S",
+   "title": "Evidence for Gas-phase Metal Deficiency in Massive Protocluster Galaxies at z ∼2.2",
+   "authors": "Sattari, Zahra; Mobasher, Bahram; Chartab, Nima; et al.",
+   "first_author": "Sattari, Zahra",
+   "pub": "The Astrophysical Journal",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJS..253....8M",
+   "title": "The CatWISE2020 Catalog",
+   "authors": "Marocco, Federico; Eisenhardt, Peter R. M.; Fowler, John W.; et al.",
+   "first_author": "Marocco, Federico",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021MNRAS.501..137H",
+   "title": "The MOSDEF survey: differences in SFR and metallicity for morphologically selected mergers at z ∼ 2",
+   "authors": "Horstman, Katelyn; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Horstman, Katelyn",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJ...908..120C",
+   "title": "The MOSDEF Survey: Environmental Dependence of the Gas-phase Metallicity of Galaxies at 1.4 ≤ z ≤ 2.6",
+   "authors": "Chartab, Nima; Mobasher, Bahram; Shapley, Alice E.; et al.",
+   "first_author": "Chartab, Nima",
+   "pub": "The Astrophysical Journal",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2021ApJ...908...47S",
+   "title": "Comparison of Observed Galaxy Properties with Semianalytic Model Predictions Using Machine Learning",
+   "authors": "Simet, Melanie; Chartab, Nima; Lu, Yu; et al.",
+   "first_author": "Simet, Melanie",
+   "pub": "The Astrophysical Journal",
+   "year": "2021"
+  },
+  {
+   "bibcode": "2020MNRAS.499.1652T",
+   "title": "The MOSDEF-LRIS Survey: The connection between massive stars and ionized gas in individual galaxies at z ∼ 2",
+   "authors": "Topping, Michael W.; Shapley, Alice E.; Reddy, Naveen A.; et al.",
+   "first_author": "Topping, Michael W.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020MNRAS.498.3648D",
+   "title": "The MOSDEF Survey: calibrating the relationship between H α star formation rate and radio continuum luminosity at 1.4 < z < 2.6",
+   "authors": "Duncan, Kenneth J.; Shivaei, Irene; Shapley, Alice E.; et al.",
+   "first_author": "Duncan, Kenneth J.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...903L..28S",
+   "title": "Dependence of the IRX-β Dust Attenuation Relation on Metallicity and Environment",
+   "authors": "Shivaei, Irene; Darvish, Behnam; Sattari, Zahra; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020MNRAS.498.5009F",
+   "title": "The MOSDEF survey: an improved Voronoi binning technique on spatially resolved stellar populations at z ∼ 2",
+   "authors": "Fetherolf, Tara; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Fetherolf, Tara",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...902L..16J",
+   "title": "The MOSDEF Survey: Neon as a Probe of ISM Physical Conditions at High Redshift",
+   "authors": "Jeong, Moon-Seong; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Jeong, Moon-Seong",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...902..123R",
+   "title": "The MOSDEF Survey: The First Direct Measurements of the Nebular Dust Attenuation Curve at High Redshift",
+   "authors": "Reddy, Naveen A.; Shapley, Alice E.; Kriek, Mariska; et al.",
+   "first_author": "Reddy, Naveen A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...899..117S",
+   "title": "The MOSDEF Survey: The Variation of the Dust Attenuation Curve with Metallicity",
+   "authors": "Shivaei, Irene; Reddy, Naveen; Rieke, George; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...899...93L",
+   "title": "The Star Formation Rate-Radius Connection: Data and Implications for Wind Strength and Halo Concentration",
+   "authors": "Lin, Lin; Faber, S. M.; Koo, David C.; et al.",
+   "first_author": "Lin, Lin",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...897...44S",
+   "title": "Selection of Massive Evolved Galaxies at 3 ≤ z ≤ 4.5 in the CANDELS Fields",
+   "authors": "Shahidi, Abtin; Mobasher, Bahram; Nayyeri, Hooshang; et al.",
+   "first_author": "Shahidi, Abtin",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020MNRAS.495.4430T",
+   "title": "The MOSDEF-LRIS Survey: the interplay between massive stars and ionized gas in high-redshift star-forming galaxies",
+   "authors": "Topping, Michael W.; Shapley, Alice E.; Reddy, Naveen A.; et al.",
+   "first_author": "Topping, Michael W.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...897L..42J",
+   "title": "Resolved Multi-element Stellar Chemical Abundances in the Brightest Quiescent Galaxy at z ∼ 2",
+   "authors": "Jafariyazani, Marziye; Newman, Andrew B.; Mobasher, Bahram; et al.",
+   "first_author": "Jafariyazani, Marziye",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...896L..26P",
+   "title": "Effects of Stellar Feedback on Stellar and Gas Kinematics of Star-forming Galaxies at 0.6 < z < 1.0",
+   "authors": "Pelliccia, Debora; Mobasher, Bahram; Darvish, Behnam; et al.",
+   "first_author": "Pelliccia, Debora",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...896L..17H",
+   "title": "Bridging between the Integrated and Resolved Main Sequence of Star Formation",
+   "authors": "Hemmati, Shoubaneh; Mobasher, Bahram; Nayyeri, Hooshang; et al.",
+   "first_author": "Hemmati, Shoubaneh",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...894...91P",
+   "title": "The MOSDEF Survey: Kinematic and Structural Evolution of Star-forming Galaxies at 1.4 ≤ z ≤ 3.8",
+   "authors": "Price, Sedona H.; Kriek, Mariska; Barro, Guillermo; et al.",
+   "first_author": "Price, Sedona H.",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJS..247...64S",
+   "title": "The BUFFALO HST Survey",
+   "authors": "Steinhardt, Charles L.; Jauzac, Mathilde; Acebron, Ana; et al.",
+   "first_author": "Steinhardt, Charles L.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJS..247...69E",
+   "title": "The CatWISE Preliminary Catalog: Motions from WISE and NEOWISE Data",
+   "authors": "Eisenhardt, Peter R. M.; Marocco, Federico; Fowler, John W.; et al.",
+   "first_author": "Eisenhardt, Peter R. M.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...892....8D",
+   "title": "Spectroscopic Confirmation of a Coma Cluster Progenitor at z ∼ 2.2",
+   "authors": "Darvish, Behnam; Scoville, Nick Z.; Martin, Christopher; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...892...30H",
+   "title": "A Comprehensive Study of Hα Emitters at z ∼ 0.62 in the DAWN Survey: The Need for Deep and Wide Regions",
+   "authors": "Harish, Santosh; Coughlin, Alicia; Rhoads, James E.; et al.",
+   "first_author": "Harish, Santosh",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...891L..10T",
+   "title": "Onset of Cosmic Reionization: Evidence of an Ionized Bubble Merely 680 Myr after the Big Bang",
+   "authors": "Tilvi, V.; Malhotra, S.; Rhoads, J. E.; et al.",
+   "first_author": "Tilvi, V.",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...890....7C",
+   "title": "Large-scale Structures in the CANDELS Fields: The Role of the Environment in Star Formation Activity",
+   "authors": "Chartab, Nima; Mobasher, Bahram; Darvish, Behnam; et al.",
+   "first_author": "Chartab, Nima",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...890...65D",
+   "title": "Searching for z > 6.5 Analogs Near the Peak of Cosmic Star Formation",
+   "authors": "Du, Xinnan; Shapley, Alice E.; Tang, Mengtao; et al.",
+   "first_author": "Du, Xinnan",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020ApJ...888L..11S",
+   "title": "The MOSDEF Survey: [S III] as a New Probe of Evolving Interstellar Medium Conditions",
+   "authors": "Sanders, Ryan L.; Jones, Tucker; Shapley, Alice E.; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2020MNRAS.491.1427S",
+   "title": "The MOSDEF survey: direct-method metallicities and ISM conditions at z ∼ 1.5-3.5",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Reddy, Naveen A.; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2019ApJ...887..204J",
+   "title": "Spatially Resolved Properties of Galaxies from CANDELS+MUSE: Radial Extinction Profile and Insights on Quenching",
+   "authors": "Jafariyazani, Marziye; Mobasher, Bahram; Hemmati, Shoubaneh; et al.",
+   "first_author": "Jafariyazani, Marziye",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019MNRAS.490.4648H",
+   "title": "H α morphologies of star clusters: a LEGUS study of H II region evolution time-scales and stochasticity in low-mass clusters",
+   "authors": "Hannon, Stephen; Lee, Janice C.; Whitmore, B. C.; et al.",
+   "first_author": "Hannon, Stephen",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...885...65F",
+   "title": "The MOSDEF Survey: The Metallicity Dependence of X-Ray Binary Populations at z ∼ 2",
+   "authors": "Fornasini, Francesca M.; Kriek, Mariska; Sanders, Ryan L.; et al.",
+   "first_author": "Fornasini, Francesca M.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...886...11L",
+   "title": "The MOSDEF Survey: A Census of AGN-driven Ionized Outflows at z = 1.4-3.8",
+   "authors": "Leung, Gene C. K.; Coil, Alison L.; Aird, James; et al.",
+   "first_author": "Leung, Gene C. K.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019MNRAS.489..555K",
+   "title": "The clustering of typical Ly α emitters from z ∼ 2.5-6: host halo masses depend on Ly α and UV luminosities",
+   "authors": "Khostovan, A. A.; Sobral, D.; Mobasher, B.; et al.",
+   "first_author": "Khostovan, A. A.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJS..243...22B",
+   "title": "The CANDELS/SHARDS Multiwavelength Catalog in GOODS-N: Photometry, Photometric Redshifts, Stellar Masses, Emission-line Fluxes, and Star Formation Rates",
+   "authors": "Barro, Guillermo; Pérez-González, Pablo G.; Cava, Antonio; et al.",
+   "first_author": "Barro, Guillermo",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...881..124M",
+   "title": "Resolved UV and [C II] Structures of Luminous Galaxies within the Epoch of Reionization",
+   "authors": "Matthee, J.; Sobral, D.; Boogaard, L. A.; et al.",
+   "first_author": "Matthee, J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...881L..35S",
+   "title": "The MOSDEF Survey: Sulfur Emission-line Ratios Provide New Insights into Evolving Interstellar Medium Conditions at High Redshift",
+   "authors": "Shapley, Alice E.; Sanders, Ryan L.; Shao, Peng; et al.",
+   "first_author": "Shapley, Alice E.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...881...17M",
+   "title": "CWISEP J193518.59-154620.3: An Extremely Cold Brown Dwarf in the Solar Neighborhood Discovered with CatWISE",
+   "authors": "Marocco, Federico; Caselden, Dan; Meisner, Aaron M.; et al.",
+   "first_author": "Marocco, Federico",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...881L..14H",
+   "title": "Bringing Manifold Learning and Dimensionality Reduction to SED Fitters",
+   "authors": "Hemmati, Shoubaneh; Capak, Peter; Pourrahmani, Milad; et al.",
+   "first_author": "Hemmati, Shoubaneh",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...877..117H",
+   "title": "Photometric Redshift Calibration Requirements for WFIRST Weak-lensing Cosmology: Predictions from CANDELS",
+   "authors": "Hemmati, Shoubaneh; Capak, Peter; Masters, Daniel; et al.",
+   "first_author": "Hemmati, Shoubaneh",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...877..146J",
+   "title": "Texas Spectroscopic Search for Lyα Emission at the End of Reionization. II. The Deepest Near-infrared Spectroscopic Observation at z ≳ 7",
+   "authors": "Jung, Intae; Finkelstein, Steven L.; Dickinson, Mark; et al.",
+   "first_author": "Jung, Intae",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...878...83W",
+   "title": "Evolution of the Gas Mass Fraction of Progenitors to Today’s Massive Galaxies: ALMA Observations in the CANDELS GOODS-S Field",
+   "authors": "Wiklind, Tommy; Ferguson, Henry C.; Guo, Yicheng; et al.",
+   "first_author": "Wiklind, Tommy",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...877...81M",
+   "title": "The Complete Calibration of the Color-Redshift Relation (C3R2) Survey: Analysis and Data Release 2",
+   "authors": "Masters, Daniel C.; Stern, Daniel K.; Cohen, Judith G.; et al.",
+   "first_author": "Masters, Daniel C.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...873..102F",
+   "title": "The MOSDEF Survey: Broad Emission Lines at z = 1.4-3.8",
+   "authors": "Freeman, William R.; Siana, Brian; Kriek, Mariska; et al.",
+   "first_author": "Freeman, William R.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019ApJ...874...18W",
+   "title": "The MOSDEF Survey: No Significant Enhancement in Star Formation or Deficit in Metallicity in Merging Galaxy Pairs at 1.5 ≲ z ≲ 3.5",
+   "authors": "Wilson, Tim J.; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Wilson, Tim J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2019MNRAS.482.2422S",
+   "title": "On the nature and physical conditions of the luminous Ly α emitter CR7 and its rest-frame UV components",
+   "authors": "Sobral, David; Matthee, Jorryt; Brammer, Gabriel; et al.",
+   "first_author": "Sobral, David",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2019"
+  },
+  {
+   "bibcode": "2018ApJ...869...92R",
+   "title": "The MOSDEF Survey: Significant Evolution in the Rest-frame Optical Emission Line Equivalent Widths of Star-forming Galaxies at z = 1.4-3.8",
+   "authors": "Reddy, Naveen A.; Shapley, Alice E.; Sanders, Ryan L.; et al.",
+   "first_author": "Reddy, Naveen A.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...867L..16Z",
+   "title": "The MOSDEF Survey: Stellar Continuum Spectra and Star Formation Histories of Active, Transitional, and Quiescent Galaxies at 1.4 < z < 2.6",
+   "authors": "Zick, Tom O.; Kriek, Mariska; Shapley, Alice E.; et al.",
+   "first_author": "Zick, Tom O.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...866...63A",
+   "title": "The MOSDEF Survey: The Nature of Mid-infrared Excess Galaxies and a Comparison of IR and UV Star Formation Tracers at z ∼ 2",
+   "authors": "Azadi, Mojegan; Coil, Alison; Aird, James; et al.",
+   "first_author": "Azadi, Mojegan",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018MNRAS.478.2999K",
+   "title": "The clustering of H β + [O III] and [O II] emitters since z ∼ 5: dependencies with line luminosity and stellar mass",
+   "authors": "Khostovan, A. A.; Sobral, D.; Mobasher, B.; et al.",
+   "first_author": "Khostovan, A. A.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018MNRAS.477.2817S",
+   "title": "The nature of luminous Ly α emitters at z ∼ 2-3: maximal dust-poor starbursts and highly ionizing AGN",
+   "authors": "Sobral, David; Matthee, Jorryt; Darvish, Behnam; et al.",
+   "first_author": "Sobral, David",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...860..111D",
+   "title": "Similar Scaling Relations for the Gas Content of Galaxies Across Environments to z ∼ 3.5",
+   "authors": "Darvish, Behnam; Scoville, Nick Z.; Martin, Christopher; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...858...96C",
+   "title": "Hα Emitting Galaxies at z ∼ 0.6 in the Deep And Wide Narrow-band Survey",
+   "authors": "Coughlin, Alicia; Rhoads, James E.; Malhotra, Sangeeta; et al.",
+   "first_author": "Coughlin, Alicia",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...858...99S",
+   "title": "The MOSDEF Survey: A Stellar Mass-SFR-Metallicity Relation Exists at z ∼ 2.3",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Kriek, Mariska; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...858..100F",
+   "title": "Demographics of Star-forming Galaxies since z ∼ 2.5. I. The UVJ Diagram in CANDELS",
+   "authors": "Fang, Jerome J.; Faber, S. M.; Koo, David C.; et al.",
+   "first_author": "Fang, Jerome J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...858...77H",
+   "title": "The DEIMOS 10K Spectroscopic Survey Catalog of the COSMOS Field",
+   "authors": "Hasinger, G.; Capak, P.; Salvato, M.; et al.",
+   "first_author": "Hasinger, G.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018MNRAS.475.1549M",
+   "title": "Major merging history in CANDELS. I. Evolution of the incidence of massive galaxy-galaxy pairs from z = 3 to z ∼ 0",
+   "authors": "Mantha, Kameswara Bharadwaj; McIntosh, Daniel H.; Brennan, Ryan; et al.",
+   "first_author": "Mantha, Kameswara Bharadwaj",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJS..235...36M",
+   "title": "SPLASH-SXDF Multi-wavelength Photometric Catalog",
+   "authors": "Mehta, Vihang; Scarlata, Claudia; Capak, Peter; et al.",
+   "first_author": "Mehta, Vihang",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018NatAs...2..324R",
+   "title": "Two peculiar fast transients in a strongly lensed host galaxy",
+   "authors": "Rodney, S. A.; Balestra, I.; Bradac, M.; et al.",
+   "first_author": "Rodney, S. A.",
+   "pub": "Nature Astronomy",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...855...42S",
+   "title": "The MOSDEF Survey: Direct Observational Constraints on the Ionizing Photon Production Efficiency, ξ ion, at z ∼ 2",
+   "authors": "Shivaei, Irene; Reddy, Naveen A.; Siana, Brian; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...853..126R",
+   "title": "Type Ia Supernova Distances at Redshift >1.5 from the Hubble Space Telescope Multi-cycle Treasury Programs: The Early Expansion Rate",
+   "authors": "Riess, Adam G.; Rodney, Steven A.; Scolnic, Daniel M.; et al.",
+   "first_author": "Riess, Adam G.",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2018ApJ...853..155D",
+   "title": "Quenching or Bursting: The Role of Stellar Mass, Environment, and Specific Star Formation Rate to z\\sim 1",
+   "authors": "Darvish, Behnam; Martin, Christopher; Gonçalves, Thiago S.; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2018"
+  },
+  {
+   "bibcode": "2017ApJ...851..145M",
+   "title": "ALMA Reveals Metals yet No Dust within Multiple Components in CR7",
+   "authors": "Matthee, J.; Sobral, D.; Boone, F.; et al.",
+   "first_author": "Matthee, J.",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017MNRAS.472.2054P",
+   "title": "The nature of massive transition galaxies in CANDELS, GAMA and cosmological simulations",
+   "authors": "Pandya, Viraj; Brennan, Ryan; Somerville, Rachel S.; et al.",
+   "first_author": "Pandya, Viraj",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017MNRAS.472..772M",
+   "title": "Spectroscopic properties of luminous Ly α emitters at z ≈ 6-7 and comparison to the Lyman-break population",
+   "authors": "Matthee, Jorryt; Sobral, David; Darvish, Behnam; et al.",
+   "first_author": "Matthee, Jorryt",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...849...48L",
+   "title": "The MOSDEF Survey: The Prevalence and Properties of Galaxy-wide AGN-driven Outflows at z ∼ 2",
+   "authors": "Leung, Gene C. K.; Coil, Alison L.; Azadi, Mojegan; et al.",
+   "first_author": "Leung, Gene C. K.",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...846..112K",
+   "title": "CANDELS: Elevated Black Hole Growth in the Progenitors of Compact Quiescent Galaxies at z ∼ 2",
+   "authors": "Kocevski, Dale D.; Barro, Guillermo; Faber, S. M.; et al.",
+   "first_author": "Kocevski, Dale D.",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...846L..30S",
+   "title": "The MOSDEF Survey: First Measurement of Nebular Oxygen Abundance at z > 4",
+   "authors": "Shapley, Alice E.; Sanders, Ryan L.; Reddy, Naveen A.; et al.",
+   "first_author": "Shapley, Alice E.",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJS..229...32S",
+   "title": "CANDELS Multi-wavelength Catalogs: Source Identification and Photometry in the CANDELS Extended Groth Strip",
+   "authors": "Stefanon, Mauro; Yan, Haojing; Mobasher, Bahram; et al.",
+   "first_author": "Stefanon, Mauro",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...837..157S",
+   "title": "The MOSDEF Survey: Metallicity Dependence of PAH Emission at High Redshift and Implications for 24 μm Inferred IR Luminosities and Star Formation Rates at z ∼ 2",
+   "authors": "Shivaei, Irene; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...837...16D",
+   "title": "Cosmic Web of Galaxies in the COSMOS Field: Public Catalog and Different Quenching for Centrals and Satellites",
+   "authors": "Darvish, Behnam; Mobasher, Bahram; Martin, D. Christopher; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...836...75D",
+   "title": "Detection of Prominent Stellar Disks in the Progenitors of Present-day Massive Elliptical Galaxies",
+   "authors": "Davari, Roozbeh H.; Ho, Luis C.; Mobasher, Bahram; et al.",
+   "first_author": "Davari, Roozbeh H.",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017MNRAS.464.4420S",
+   "title": "Galaxy Zoo: quantitative visual morphological classifications for 48 000 galaxies from CANDELS",
+   "authors": "Simmons, B. D.; Lintott, Chris; Willett, Kyle W.; et al.",
+   "first_author": "Simmons, B. D.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...835...27A",
+   "title": "The MOSDEF Survey: AGN Multi-wavelength Identification, Selection Biases, and Host Galaxy Properties",
+   "authors": "Azadi, Mojegan; Coil, Alison L.; Aird, James; et al.",
+   "first_author": "Azadi, Mojegan",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJ...834...81J",
+   "title": "Evidence for Reduced Specific Star Formation Rates in the Centers of Massive Galaxies at z = 4",
+   "authors": "Jung, Intae; Finkelstein, Steven L.; Song, Mimi; et al.",
+   "first_author": "Jung, Intae",
+   "pub": "The Astrophysical Journal",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2017ApJS..228....7N",
+   "title": "CANDELS Multi-wavelength Catalogs: Source Identification and Photometry in the CANDELS COSMOS Survey Field",
+   "authors": "Nayyeri, H.; Hemmati, S.; Mobasher, B.; et al.",
+   "first_author": "Nayyeri, H.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2017"
+  },
+  {
+   "bibcode": "2016Natur.540..248K",
+   "title": "A massive, quiescent, population II galaxy at a redshift of 2.1",
+   "authors": "Kriek, Mariska; Conroy, Charlie; van Dokkum, Pieter G.; et al.",
+   "first_author": "Kriek, Mariska",
+   "pub": "Nature",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016MNRAS.463.2363K",
+   "title": "The nature of Hβ+[O III] and [O II] emitters to z ∼ 5 with HiZELS: stellar mass functions and the evolution of EWs",
+   "authors": "Khostovan, A. A.; Sobral, D.; Mobasher, B.; et al.",
+   "first_author": "Khostovan, A. A.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...825..113D",
+   "title": "The Effects of the Local Environment and Stellar Mass on Galaxy Quenching to z ∼ 3",
+   "authors": "Darvish, Behnam; Mobasher, Bahram; Sobral, David; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...825L..23S",
+   "title": "The MOSDEF Survey: Detection of [O III]λ4363 and the Direct-method Oxygen Abundance of a Star-forming Galaxy at z = 3.08",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Kriek, Mariska; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...822...29F",
+   "title": "Rest-UV Absorption Lines as Metallicity Estimator: The Metal Content of Star-forming Galaxies at z ~ 5",
+   "authors": "Faisst, A. L.; Capak, P. L.; Davidzon, I.; et al.",
+   "first_author": "Faisst, A. L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...820L..23S",
+   "title": "The MOSDEF Survey: The Strong Agreement between Hα and UV-to-FIR Star Formation Rates for z ~ 2 Star-forming Galaxies",
+   "authors": "Shivaei, Irene; Kriek, Mariska; Reddy, Naveen A.; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...820L...1K",
+   "title": "Evolution of Intrinsic Scatter in the SFR-Stellar Mass Correlation at 0.5 < z < 3",
+   "authors": "Kurczynski, Peter; Gawiser, Eric; Acquaviva, Viviana; et al.",
+   "first_author": "Kurczynski, Peter",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...819...80P",
+   "title": "The MOSDEF Survey: Dynamical and Baryonic Masses and Kinematic Structures of Star-forming Galaxies at 1.4 ≤ z ≤ 2.6",
+   "authors": "Price, Sedona H.; Kriek, Mariska; Shapley, Alice E.; et al.",
+   "first_author": "Price, Sedona H.",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2016ApJ...816...23S",
+   "title": "The MOSDEF Survey: Electron Density and Ionization Parameter at z ~ 2.3",
+   "authors": "Sanders, Ryan L.; Shapley, Alice E.; Kriek, Mariska; et al.",
+   "first_author": "Sanders, Ryan L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2016"
+  },
+  {
+   "bibcode": "2015PASJ...67..104T",
+   "title": "The Subaru COSMOS 20: Subaru optical imaging of the HST COSMOS field with 20 filters*",
+   "authors": "Taniguchi, Yoshiaki; Kajisawa, Masaru; Kobayashi, Masakazu A. R.; et al.",
+   "first_author": "Taniguchi, Yoshiaki",
+   "pub": "Publications of the Astronomical Society of Japan",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...814...84D",
+   "title": "Spectroscopic Study of Star-forming Galaxies in Filaments and the Field at z ~ 0.5: Evidence for Environmental Dependence of Electron Density",
+   "authors": "Darvish, Behnam; Mobasher, Bahram; Sobral, David; et al.",
+   "first_author": "Darvish, Behnam",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...815...98S",
+   "title": "The MOSDEF Survey: Dissecting the Star Formation Rate versus Stellar Mass Relation Using Hα and Hβ Emission Lines at z ∼ 2",
+   "authors": "Shivaei, Irene; Reddy, Naveen A.; Shapley, Alice E.; et al.",
+   "first_author": "Shivaei, Irene",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...815...57U",
+   "title": "A Correlation between Lyα Spectral Line Profile and Rest-frame UV Morphology",
+   "authors": "U, Vivian; Hemmati, Shoubaneh; Darvish, Behnam; et al.",
+   "first_author": "U, Vivian",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015AJ....150..156R",
+   "title": "Two SNe Ia at Redshift ∼2: Improved Classification and Redshift Determination with Medium-band Infrared Imaging",
+   "authors": "Rodney, Steven A.; Riess, Adam G.; Scolnic, Daniel M.; et al.",
+   "first_author": "Rodney, Steven A.",
+   "pub": "The Astronomical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015MNRAS.454..463A",
+   "title": "Submegaparsec individual photometric redshift estimation from cosmic web constraints",
+   "authors": "Aragon-Calvo, M. A.; van de Weygaert, Rien; Jones, Bernard J. T.; et al.",
+   "first_author": "Aragon-Calvo, M. A.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...813...78F",
+   "title": "Probing the Physical Properties of z = 4.5 Lyman Alpha Emitters with Spitzer",
+   "authors": "Finkelstein, Keely D.; Finkelstein, Steven L.; Tilvi, Vithal; et al.",
+   "first_author": "Finkelstein, Keely D.",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...813...53M",
+   "title": "Mapping the Galaxy Color-Redshift Relation: Optimal Photometric Redshift Calibration Strategies for Cosmology Surveys",
+   "authors": "Masters, Daniel; Capak, Peter; Stern, Daniel; et al.",
+   "first_author": "Masters, Daniel",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...814...46H",
+   "title": "Nebular and Stellar Dust Extinction Across the Disk of Emission-line Galaxies on Kiloparsec Scales",
+   "authors": "Hemmati, Shoubaneh; Mobasher, Bahram; Darvish, Behnam; et al.",
+   "first_author": "Hemmati, Shoubaneh",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...813...93S",
+   "title": "The Rate of Core Collapse Supernovae to Redshift 2.5 from the CANDELS and CLASH Supernova Surveys",
+   "authors": "Strolger, Louis-Gregory; Dahlen, Tomas; Rodney, Steven A.; et al.",
+   "first_author": "Strolger, Louis-Gregory",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJS..221...11K",
+   "title": "CANDELS Visual Classifications: Scheme, Data Release, and First Results",
+   "authors": "Kartaltepe, Jeyhan S.; Mozena, Mark; Kocevski, Dale; et al.",
+   "first_author": "Kartaltepe, Jeyhan S.",
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015MNRAS.452.3948K",
+   "title": "Evolution of the H β + [O III] and [O II] luminosity functions and the [O II] star formation history of the Universe up to z ∼ 5 from HiZELS",
+   "authors": "Khostovan, A. A.; Sobral, D.; Mobasher, B.; et al.",
+   "first_author": "Khostovan, A. A.",
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2015"
+  },
+  {
+   "bibcode": "2015ApJ...810...71F",
+   "title": "The Evolution of the Galaxy Rest-frame Ultraviolet Luminosity Function over the First Two Billion Years",
+   "authors": "Finkelstein, Steven L.; Ryan, Russell E., Jr.; Papovich, Casey; et al.",
+   "first_author": "Finkelstein, Steven L.",
+   "pub": "The Astrophysical Journal",
+   "year": "2015"
+  }
+ ]
+}

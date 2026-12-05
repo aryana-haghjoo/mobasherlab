@@ -1,0 +1,5 @@
+# Source files kept locally, not published
+*.avif
+CV_*.pdf
+.DS_Store
+__pycache__/
