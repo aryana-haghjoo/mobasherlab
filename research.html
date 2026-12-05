@@ -275,8 +275,51 @@
         <div class="refs">
           <span class="refs-label">Papers</span>
           <a class="ref-chip" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...977..202S/abstract" target="_blank" rel="noopener">Sanjaripour et al. 2024, ApJ 977, 202</a>
-          <a class="ref-chip" href="https://ui.adsabs.harvard.edu/abs/2025ApJ...992..138S/abstract" target="_blank" rel="noopener">Sanjaripour et al. 2025, ApJ 992, 138</a>
           <a class="ref-chip" href="https://ui.adsabs.harvard.edu/abs/2019ApJ...881L..14H/abstract" target="_blank" rel="noopener">Hemmati et al. 2019, ApJL 881, L14</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <h3>Finding black holes in dwarf galaxies with self-organizing maps</h3>
+          <span class="status published">Published</span>
+        </div>
+        <div class="prose">
+          <p>Active galactic nuclei in dwarf galaxies trace the seeds of supermassive black holes, but they are hard to find: they are faint, their hosts are metal-poor, and star formation can mimic or hide their signatures. Each selection method (emission-line BPT diagrams, broad lines, X-rays, variability, WISE colors) has its own biases. We trained a 51&nbsp;×&nbsp;51 SOM on nine-band photometry, from the near-UV to the mid-infrared, of 30,344 dwarf galaxies (z&nbsp;&lt;&nbsp;0.055, M<sub>*</sub>&nbsp;&lt;&nbsp;10<sup>9.5</sup>&nbsp;M<sub>&#9737;</sub>) from the NASA-Sloan Atlas, and mapped 438 known dwarf AGN onto it.</p>
+        </div>
+        <div class="cols">
+          <div><h4>Findings</h4><ul>
+            <li>AGN found by different methods occupy distinct, partly overlapping regions of SED space, revealing selection biases tied to host properties</li>
+            <li>BPT-selected AGN cluster at higher masses; X-ray and variability-selected AGN spread more widely</li>
+            <li>WISE-selected AGN split into a bluer, starburst-like group and a redder, AGN-like group, which may help separate true AGN from starburst contaminants</li>
+            <li>A subset of luminous AGN sits in faint, low-mass hosts</li>
+          </ul></div>
+        </div>
+        <div class="refs">
+          <span class="refs-label">Paper</span>
+          <a class="ref-chip" href="https://ui.adsabs.harvard.edu/abs/2025ApJ...992..138S/abstract" target="_blank" rel="noopener">Sanjaripour et al. 2025, ApJ 992, 138</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <h3>Tokenizers for astronomical foundation models</h3>
+          <span class="status published">PAI 2026 spotlight</span>
+        </div>
+        <div class="prose">
+          <p>Before a transformer can learn from images, the images must be cut into tokens, and that choice shapes what the model learns. In collaboration with the Harvard AstroAI team, we compared four tokenization strategies (Affine, AIM, JetFormer and VQ-VAE) within one transformer framework, training on 640,000 galaxy images from the DESI Legacy Survey with a shared AstroPT backbone. Each was scored on how well it reconstructs images and how well its representations predict independently measured physical properties of galaxies.</p>
+        </div>
+        <div class="cols">
+          <div><h4>Findings</h4><ul>
+            <li>The flow-based JetFormer reconstructs images best, while VQ-VAE gives the strongest probes of physical properties</li>
+            <li>Affine and AIM better preserve localized morphological detail</li>
+            <li>Reconstruction quality and representation quality are decoupled; no single tokenizer wins every task</li>
+            <li>Physical measurements of galaxies make an interpretable benchmark for scientific foundation models</li>
+          </ul></div>
+        </div>
+        <div class="refs">
+          <span class="refs-label">Paper</span>
+          <a class="ref-chip" href="https://arxiv.org/abs/2606.25610" target="_blank" rel="noopener">Sanjaripour et al. 2026, Conference on Physics and AI (Stanford), arXiv:2606.25610</a>
         </div>
       </article>
 
