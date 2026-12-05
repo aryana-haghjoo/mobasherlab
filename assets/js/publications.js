@@ -3,24 +3,53 @@
 (function () {
   'use strict';
 
-  /* First authors that count as "group-led": current members and alumni.
-     Matched against ADS "Surname, Given" on surname + first initial.
-     Add new members here. */
-  var GROUP_AUTHORS = [
-    'Mobasher, B', 'Rezaee, S', 'Taamoli, S', 'Hadi, A',
-    'Haghjoo, A', 'Sanford, K', 'Hatamnia, H', 'Henson, L', 'Reyes, A',
-    'Shahidi, A', 'Nayyeri, H', 'Hemmati, S', 'Chartab, N', 'Sattari, Z',
-    'DeGroot, L', 'de Groot, L', 'Jafariyazani, M', 'Pagul, A', 'Hannon, S',
-    'Sanjaripour, S', 'Darvish, B', 'Masters, D', 'Simet, M', 'Izard, A',
-    'McPartland, C', 'Pelliccia, D', 'de la Vega, A', 'Hathi, N', 'Du, X'
+  /* The page lists only papers whose FIRST author was in the group when the
+     paper came out. Every paper in data/publications.json already has Bahram
+     Mobasher as an author (that is the ADS query).
+       name:  ADS "Surname, I" (surname + first initial; accents ignored)
+       from:  first year to count (omit if they published nothing before joining)
+       until: last year to count = year they left + 1, because papers appear
+              months after the work is done (omit for current members)
+     When someone joins, add a line; when they leave, add their "until". */
+  var GROUP = [
+    { name: 'Mobasher, B' },
+    // current members
+    { name: 'Haghjoo, A' }, { name: 'Hadi, A' }, { name: 'Hatamnia, H' },
+    { name: 'Henson, L' }, { name: 'Reyes, A' }, { name: 'Shahidi, A' },
+    { name: 'de la Vega, A', from: 2022 },
+    // alumni
+    { name: 'Rezaee, S', from: 2024, until: 2027 },
+    { name: 'Sanjaripour, S', until: 2027 }, { name: 'Taamoli, S', until: 2026 },
+    { name: 'Sanford, K', until: 2027 }, { name: 'Sattari, Z', until: 2024 },
+    { name: 'Hannon, S', until: 2023 }, { name: 'Pagul, A', until: 2023 },
+    { name: 'Du, X', from: 2019, until: 2023 }, { name: 'Jafariyazani, M', until: 2022 },
+    { name: 'Chartab, N', until: 2022 }, { name: 'McPartland, C', from: 2020, until: 2022 },
+    { name: 'Pelliccia, D', from: 2019, until: 2021 }, { name: 'Simet, M', from: 2016, until: 2020 },
+    { name: 'Izard, A', from: 2016, until: 2020 }, { name: 'Stickley, N', from: 2015, until: 2017 },
+    { name: 'Aragon-Calvo, M', from: 2013, until: 2017 }, { name: 'Hemmati, S', until: 2016 },
+    { name: 'Darvish, B', until: 2016 }, { name: 'DeGroot, L', until: 2016 },
+    { name: 'Nayyeri, H', until: 2015 }, { name: 'Masters, D', until: 2015 },
+    { name: 'U, V', from: 2012, until: 2015 }, { name: 'Miller, S', from: 2012, until: 2014 },
+    { name: 'Mallery, R', from: 2010, until: 2013 }, { name: 'Tokoku, C', from: 2010, until: 2012 },
+    { name: 'Hathi, N', from: 2008, until: 2011 }, { name: 'Messias, H', until: 2012 },
+    { name: 'Villanoeva, E', until: 2009 }, { name: 'Jenkins, L', from: 2005, until: 2008 },
+    { name: 'Puzia, T', from: 2003, until: 2007 }, { name: 'Afonso, J', until: 2003 },
+    { name: 'Georgakakis, A', until: 2000 }, { name: 'Stephenson, L', until: 1999 },
+    { name: 'Hopkins, A', until: 1998 }
   ];
-  var groupSet = GROUP_AUTHORS.map(function (s) { return s.toLowerCase(); });
-  function isGroupLed(first) {
-    if (!first) return false;
-    var parts = first.split(',');
+  function norm(s) {
+    return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  }
+  var groupIndex = {};
+  GROUP.forEach(function (g) { groupIndex[norm(g.name)] = g; });
+  function isGroupPaper(p) {
+    if (!p.first_author) return false;
+    var parts = p.first_author.split(',');
     if (parts.length < 2) return false;
-    var key = (parts[0].trim() + ', ' + parts[1].trim().charAt(0)).toLowerCase();
-    return groupSet.indexOf(key) !== -1;
+    var g = groupIndex[norm(parts[0]) + ', ' + norm(parts[1]).charAt(0)];
+    if (!g) return false;
+    var y = parseInt(p.year, 10);
+    return !((g.from && y < g.from) || (g.until && y > g.until));
   }
 
   var JOURNAL_ABBR = {
@@ -39,11 +68,9 @@
   var input = document.getElementById('pubSearch');
   var countEl = document.getElementById('pubCount');
   var updatedEl = document.getElementById('pubUpdated');
-  var filterBtns = document.querySelectorAll('[data-filter]');
   if (!root) return;
 
   var papers = [];
-  var filter = 'all';
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -64,7 +91,6 @@
     var q = (input.value || '').trim().toLowerCase();
     var terms = q ? q.split(/\s+/) : [];
     var list = papers.filter(function (p) {
-      if (filter === 'group' && !p._group) return false;
       if (!terms.length) return true;
       return terms.every(function (t) { return p._hay.indexOf(t) !== -1; });
     });
@@ -87,14 +113,13 @@
       return b - a;
     });
 
-    var openAll = terms.length > 0 || filter === 'group';
+    var openAll = true;
     root.innerHTML = years.map(function (y, i) {
       var items = byYear[y].map(function (p) {
         var journal = JOURNAL_ABBR[p.pub] || p.pub;
-        return '<li class="pub' + (p._group ? ' is-group' : '') + '">' +
+        return '<li class="pub">' +
           '<a class="pub-title" href="https://ui.adsabs.harvard.edu/abs/' + encodeURIComponent(p.bibcode) +
           '/abstract" target="_blank" rel="noopener">' + hl(p.title, terms) + '</a>' +
-          (p._group ? '<span class="pub-badge tag tag-gold" title="First author is a group member or alumnus">Group-led</span>' : '') +
           '<div class="pub-meta">' + hl(p.authors, terms) +
           (journal ? ' · <span class="journal">' + hl(journal, terms) + '</span>' : '') + '</div>' +
           '</li>';
@@ -106,13 +131,6 @@
     }).join('');
   }
 
-  filterBtns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      filter = b.getAttribute('data-filter');
-      filterBtns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      render();
-    });
-  });
   var t;
   input.addEventListener('input', function () {
     clearTimeout(t);
@@ -122,15 +140,15 @@
   fetch('data/publications.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
-      papers = (data.papers || []).map(function (p) {
-        p._group = isGroupLed(p.first_author);
+      var all = data.papers || [];
+      papers = all.filter(isGroupPaper).map(function (p) {
         p._hay = [p.title, p.authors, p.pub, JOURNAL_ABBR[p.pub] || '', p.year].join(' ').toLowerCase();
         return p;
       });
       if (updatedEl) {
-        updatedEl.textContent = 'Showing the ' + papers.length + ' most recent of ' +
-          Number(data.total || papers.length).toLocaleString() +
-          ' refereed papers on NASA ADS · last updated ' + (data.updated || '—') + '.';
+        updatedEl.textContent = papers.length + ' first-author papers by group members, selected from ' +
+          all.length + ' of Bahram Mobasher\u2019s ' + Number(data.total || all.length).toLocaleString() +
+          ' refereed papers on NASA ADS · last updated ' + (data.updated || '\u2014') + '.';
       }
       render();
     })

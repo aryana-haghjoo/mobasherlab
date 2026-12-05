@@ -27,7 +27,7 @@ OUT = ROOT / "data" / "publications.json"
 # misses older papers, and the database filter excludes a namesake in
 # structural engineering whose papers live in other ADS collections.
 QUERY = 'author:"Mobasher, B" property:refereed database:astronomy'
-ROWS = 300
+ROWS = 2000  # ADS maximum per request; the full record is ~430 papers
 FIELDS = "bibcode,title,author,pub,year,doi,citation_count"
 
 

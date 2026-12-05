@@ -32,9 +32,12 @@ large originals from phones are 4–5 MB), and encode the email address with the
 one-line Python command given there. Move graduates to the alumni section and
 add a row to the Ph.D. table.
 
-Also add the new member's surname and first initial to `GROUP_AUTHORS` in
-`assets/js/publications.js`, so their first-author papers get the
-"Group-led" badge.
+Also add the new member to the `GROUP` list at the top of
+`assets/js/publications.js` (surname and first initial, plus `from`, the year
+they joined). The publications page lists only papers whose first author is a
+group member, written while they were here. When someone leaves, set `until`
+to the year they left plus one, so papers finished in the year after they left
+still count.
 
 **Change the menu or footer.** Edit them in `index.html` only, then run
 
@@ -51,10 +54,11 @@ the new version instead of a cached copy.
 
 ## Publications
 
-`data/publications.json` holds the newest 300 refereed papers matching
+`data/publications.json` holds all refereed papers (up to 2000) matching
 `author:"Mobasher, B"` in the NASA ADS astronomy database.
 `.github/workflows/update-publications.yml` refreshes it every Monday and
-commits the change.
+commits the change. The page then shows only the group-led subset described
+above.
 
 The workflow needs an ADS API token stored as a repository secret:
 
