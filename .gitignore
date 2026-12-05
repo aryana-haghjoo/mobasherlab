@@ -1,4 +1,5 @@
-# Source files kept locally, not published
+# Private source material (original photos, CVs) — kept locally, never published
+_private/
 *.avif
 CV_*.pdf
 .DS_Store

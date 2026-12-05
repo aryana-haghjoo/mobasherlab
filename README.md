@@ -99,6 +99,14 @@ domain.
    redirects the repository's git and web URLs, but **not** the old Pages
    address, so update any links pointing to the old one.
 
+## Private files
+
+`_private/` holds source material that must not be published: the original
+photo of Bahram and his full CV, which includes personal phone numbers. Git
+ignores the folder, so it is never committed or put online. The site uses a
+resized copy of the photo, `assets/img/site/bahram-mobasher.jpg`. Do not move
+the CV into the published folders.
+
 ## Credits
 
 Home-page background: JWST image of SMACS 0723 (NASA, ESA, CSA, STScI). Survey
