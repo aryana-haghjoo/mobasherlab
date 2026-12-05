@@ -17,7 +17,7 @@
     { name: 'Haghjoo, A' }, { name: 'Hadi, A' }, { name: 'Hatamnia, H' },
     { name: 'Henson, L' }, { name: 'Reyes, A' }, { name: 'Moore, A', from: 2025 },
     // alumni
-    { name: 'Shahidi, A', from: 2017, until: 2027 }, { name: 'de la Vega, A', from: 2022, until: 2027 },
+    { name: 'Shahidi, A', from: 2017, until: 2027 }, { name: 'Khostovan, A', from: 2012, until: 2019 }, { name: 'de la Vega, A', from: 2022, until: 2027 },
     { name: 'Rezaee, S', from: 2024, until: 2027 },
     { name: 'Sanjaripour, S', until: 2027 }, { name: 'Taamoli, S', until: 2026 },
     { name: 'Sanford, K', until: 2027 }, { name: 'Sattari, Z', until: 2024 },
