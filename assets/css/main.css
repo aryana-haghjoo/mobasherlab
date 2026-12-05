@@ -874,6 +874,16 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .mini h3 { font-size: 1.08rem; }
 .mini p { font-size: .84rem; color: var(--bone-dim); }
 
+/* alumni: group role line + compact entries */
+.in-group { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .05em; color: var(--blue); margin-top: .15rem; }
+.person-body .in-group { margin: 0; }
+.alum-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+@media (max-width: 760px) { .alum-grid { grid-template-columns: 1fr; } }
+.alum { display: flex; gap: 1rem; align-items: flex-start; padding: 1.1rem 1.2rem; background: var(--ink-card); border: 1px solid var(--line); border-radius: var(--radius); }
+.alum h3 { font-size: 1.08rem; }
+.alum-now { font-size: .86rem; color: var(--gold); margin-top: .1rem; }
+.alum-thesis { font-size: .82rem; color: var(--bone-dim); margin-top: .35rem; }
+
 /* alumni table */
 .alumni-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .alumni-table th {
