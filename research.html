@@ -235,8 +235,8 @@
           <p>Spectral resolution limits how much physics can be read from a galaxy spectrum. High-resolution data separate emission lines cleanly and allow robust measurements of redshift, star-formation rate, chemical abundance and ionization. <strong>specsr</strong> sharpens low-resolution JWST/NIRSpec prism spectra by about a factor of ten in resolving power (R&nbsp;~&nbsp;100 &rarr; R&nbsp;~&nbsp;1000), recovering narrow structure such as the [O&nbsp;III]&nbsp;&lambda;&lambda;4959,5007 doublet and H&beta; that the prism blends together. It is trained on JADES galaxies observed with both the prism and the medium-resolution gratings.</p>
         </div>
         <figure class="figure">
-          <div class="fig-img" data-zoom><img src="assets/img/research/specsr-architecture.webp" width="1600" height="752" alt="The specsr pipeline: a prism spectrum passes through SR1, a conservative CNN, then SR2, an attention refiner with 98 emission-line tokens, guided by a redshift head that predicts P(z) and places a line mask" loading="lazy"></div>
-          <figcaption><b>Three stages, trained in sequence.</b> SR1, a residual CNN, makes a first reconstruction with a per-pixel uncertainty. A redshift head turns it into a probability distribution P(z), which tells SR2, an attention network with one token per emission line, where the lines belong. The inset spectra are real predictions for a held-out galaxy.</figcaption>
+          <div class="fig-img" data-zoom><img src="assets/img/research/generated-spectra.webp" width="1211" height="731" alt="A low-resolution prism spectrum compared with the AI super-resolved spectrum" loading="lazy"></div>
+          <figcaption><b>Recovering blended lines.</b> A low-resolution JWST/NIRSpec prism spectrum (purple) compared with the AI super-resolved spectrum (orange). The model recovers emission-line structure that is blended at low resolution.</figcaption>
         </figure>
         <div class="cols">
           <div><h4>Method</h4><ul>
