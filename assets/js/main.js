@@ -173,7 +173,7 @@
   var lines = nodes.map(function () { var l = document.createElementNS(NS, 'line'); svg.appendChild(l); return l; });
   var still = window.matchMedia('(prefers-reduced-motion: reduce)');
   var mobile = window.matchMedia('(max-width: 760px)');
-  var DEG_PER_SEC = 360 / 240;           // one full turn every four minutes
+  var DEG_PER_SEC = 360 / 150;           // one full turn every two and a half minutes
   var offset = -90, last = 0, paused = false, visible = true, raf = 0;
 
   function place() {
@@ -184,6 +184,7 @@
     var w = orbit.clientWidth, h = orbit.clientHeight, cx = w / 2, cy = h / 2;
     var r = Math.min(cx, cy) - 70;
     ring.style.width = ring.style.height = (2 * r) + 'px';
+    ring.style.transform = 'translate(-50%,-50%) rotate(' + offset + 'deg)';
     var rc = 100;                        // radius of the centre circle
     nodes.forEach(function (n, i) {
       var a = (offset + i * 360 / nodes.length) * Math.PI / 180;
