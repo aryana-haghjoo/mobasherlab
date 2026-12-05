@@ -15,7 +15,7 @@
     { name: 'Mobasher, B' },
     // current members
     { name: 'Haghjoo, A' }, { name: 'Hadi, A' }, { name: 'Hatamnia, H' },
-    { name: 'Henson, L' }, { name: 'Reyes, A' },
+    { name: 'Henson, L' }, { name: 'Reyes, A' }, { name: 'Moore, A' },
     // alumni
     { name: 'Shahidi, A', until: 2027 }, { name: 'de la Vega, A', from: 2022, until: 2027 },
     { name: 'Rezaee, S', from: 2024, until: 2027 },
