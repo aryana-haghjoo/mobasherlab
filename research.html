@@ -229,34 +229,80 @@
       <article class="project reveal">
         <div class="project-head">
           <h3>Super-resolving galaxy spectra with physics-informed AI</h3>
-          <span class="status ongoing">Ongoing</span>
+          <span class="status published">Published</span>
         </div>
         <div class="prose">
-          <p>Spectral resolution limits how much physics can be read from a galaxy spectrum. High-resolution data separate emission lines cleanly and allow robust measurements of redshift, star-formation rate, chemical abundance and ionization. We are building a physics-informed AI framework that reconstructs higher-resolution galaxy spectra from low-resolution observations, trained on JWST/NIRSpec galaxies from the JADES survey that were observed in both the low-resolution prism and the medium-resolution gratings.</p>
+          <p>Spectral resolution limits how much physics can be read from a galaxy spectrum. High-resolution data separate emission lines cleanly and allow robust measurements of redshift, star-formation rate, chemical abundance and ionization. <strong>specsr</strong> sharpens low-resolution JWST/NIRSpec prism spectra by about a factor of ten in resolving power (R&nbsp;~&nbsp;100 &rarr; R&nbsp;~&nbsp;1000), recovering narrow structure such as the [O&nbsp;III]&nbsp;&lambda;&lambda;4959,5007 doublet and H&beta; that the prism blends together. It is trained on JADES galaxies observed with both the prism and the medium-resolution gratings.</p>
         </div>
         <figure class="figure">
-          <div class="fig-img" data-zoom><img src="assets/img/research/generated-spectra.webp" width="1211" height="731" alt="A low-resolution prism spectrum compared with the AI super-resolved spectrum and the grating target" loading="lazy"></div>
-          <figcaption><b>Recovering blended lines.</b> A low-resolution prism spectrum (purple) compared with the AI super-resolved spectrum (orange). The model recovers emission-line structure that is blended at low resolution.</figcaption>
+          <div class="fig-img" data-zoom><img src="assets/img/research/specsr-architecture.webp" width="1600" height="752" alt="The specsr pipeline: a prism spectrum passes through SR1, a conservative CNN, then SR2, an attention refiner with 98 emission-line tokens, guided by a redshift head that predicts P(z) and places a line mask" loading="lazy"></div>
+          <figcaption><b>Three stages, trained in sequence.</b> SR1, a residual CNN, makes a first reconstruction with a per-pixel uncertainty. A redshift head turns it into a probability distribution P(z), which tells SR2, an attention network with one token per emission line, where the lines belong. The inset spectra are real predictions for a held-out galaxy.</figcaption>
         </figure>
         <div class="cols">
           <div><h4>Method</h4><ul>
             <li>Paired JWST/NIRSpec prism and grating spectra from JADES</li>
-            <li>Learns statistical and physical relations between the pairs</li>
-            <li>Recovers narrow emission-line structure blended at low resolution</li>
+            <li>Physics-informed losses; 98 emission-line tokens placed at the inferred redshift</li>
+            <li>A per-pixel uncertainty on every output spectrum</li>
+            <li>Train/test splits drawn over galaxies, so no galaxy leaks across them</li>
           </ul></div>
           <div><h4>Results</h4><ul>
-            <li>Better emission-line fidelity and signal-to-noise</li>
-            <li>Evaluated on galaxies held out from training</li>
-            <li>Scales to large low-resolution surveys</li>
+            <li>Deblends features unresolved at prism resolution</li>
+            <li>Higher emission-line S/N for [O&nbsp;II], H&beta;, [O&nbsp;III] and H&alpha;</li>
+            <li>Noise-limited residuals above ~2&nbsp;&micro;m</li>
+            <li>Limits are measured and published: e.g. total line fluxes should still be taken from the input spectrum</li>
           </ul></div>
-          <div><h4>Next</h4><ul>
-            <li>Euclid spectroscopy</li>
-            <li>Nancy Grace Roman Space Telescope grism surveys</li>
+          <div><h4>Open source</h4><ul>
+            <li><a href="https://github.com/aryana-haghjoo/specsr" target="_blank" rel="noopener">Code on GitHub</a>, installable with <code>pip install specsr</code></li>
+            <li><a href="https://huggingface.co/aryana-haghjoo/specsr" target="_blank" rel="noopener">Trained weights on Hugging Face</a></li>
+            <li><a href="https://aryana-haghjoo.github.io/specsr/" target="_blank" rel="noopener">Documentation and tutorials</a></li>
           </ul></div>
         </div>
         <div class="refs">
           <span class="refs-label">Paper</span>
-          <a class="ref-chip" href="https://arxiv.org/abs/2603.18357" target="_blank" rel="noopener">Haghjoo et al. 2026, arXiv:2603.18357</a>
+          <a class="ref-chip" href="https://arxiv.org/abs/2603.18357" target="_blank" rel="noopener">Haghjoo et al. 2026, ApJ, arXiv:2603.18357</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <h3>From JWST to Roman: super-resolving grism spectra without inventing lines</h3>
+          <span class="status ongoing">Ongoing</span>
+        </div>
+        <div class="prose">
+          <p>The Nancy Grace Roman Space Telescope will take slitless grism spectra of millions of emission-line galaxies. At Roman&rsquo;s resolving power, H&alpha; blends with [N&nbsp;II] and [O&nbsp;III] with H&beta;, and a single detected line can be mistaken for another, which biases the redshift. <strong>specsr-roman</strong> carries the JWST framework over to Roman, trained on 23,845 simulated spectra of 10,039 galaxies (OpenUniverse2024, dispersed through the Roman grism model and extracted with grizli). It is built around one constraint: a model that invents plausible emission lines is worse than useless in a survey, so it is explicitly penalized for drawing what the data could not have revealed.</p>
+        </div>
+        <figure class="figure">
+          <div class="fig-img" data-zoom><img src="assets/img/research/roman-pipeline.webp" width="1600" height="975" alt="The specsr-roman pipeline in three bands: simulating the training data, spectral super-resolution with SR1 and SR2, and a redshift branch combining the grism spectrum with Roman and optionally Rubin photometry" loading="lazy"></div>
+          <figcaption><b>Simulation to super-resolution.</b> Simulated grism spectra train a conservative CNN with an anti-hallucination penalty, then an attention refiner. The redshift branch combines the spectrum with Roman photometry, and optionally Rubin <i>ugrizy</i>, and keeps the full P(z) so that a line-identification ambiguity shows up as uncertainty instead of a wrong answer.</figcaption>
+        </figure>
+        <div class="cols">
+          <div><h4>Results on 2,384 held-out spectra</h4><ul>
+            <li>Redshift scatter (NMAD) of 0.0013 with the grism and three Roman bands</li>
+            <li>Catastrophic redshift failures fall from 0.67% to 0.04% when Rubin photometry is added</li>
+            <li>About 90% of line amplitude recovered, even for marginal (S/N&nbsp;2&ndash;3) lines</li>
+          </ul></div>
+          <div><h4>Open source</h4><ul>
+            <li><a href="https://github.com/aryana-haghjoo/specsr-roman" target="_blank" rel="noopener">Code on GitHub</a> and <code>pip install specsr-roman</code></li>
+            <li><a href="https://huggingface.co/aryana-haghjoo/roman-spectral-superresolution" target="_blank" rel="noopener">Weights</a> and <a href="https://huggingface.co/datasets/aryana-haghjoo/romansr-data" target="_blank" rel="noopener">training data</a> on Hugging Face</li>
+          </ul></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-head">
+          <h3>Sharper at what cost? Deep learning versus classical deconvolution</h3>
+          <span class="status ongoing">Ongoing</span>
+        </div>
+        <div class="prose">
+          <p>A super-resolved spectrum only helps if it beats what simpler methods already do. This benchmark scores the specsr network against seven classical deconvolution methods (cubic interpolation, Wiener, Tikhonov, Wiener with total variation, Richardson&ndash;Lucy, wavelet-sparse FISTA and a redshift-informed matched filter) on the same JADES prism spectra. The answer is more nuanced than a leaderboard: no method beats plain interpolation pixel by pixel, while the network raises line signal-to-noise above that of the high-resolution reference itself but recovers only part of the true line amplitudes and detects more false lines. Closing four separate &ldquo;metric traps&rdquo; was needed before the comparison meant anything, and they are documented for anyone benchmarking a similar method.</p>
+        </div>
+        <figure class="figure">
+          <div class="fig-img" data-zoom><img src="assets/img/research/deconvolution-benchmark.webp" width="1600" height="840" alt="Seven classical deconvolution methods applied to a one-dimensional toy problem, each panel comparing the method's reconstruction with the known truth" loading="lazy"></div>
+          <figcaption><b>Seven classical methods on a known truth.</b> A close doublet that the instrument blurs into one blob, plus a weak isolated line. Each panel shows one method&rsquo;s reconstruction, colored by the prior it uses, from none to the physics of where lines must fall.</figcaption>
+        </figure>
+        <div class="refs">
+          <span class="refs-label">Code</span>
+          <a class="ref-chip" href="https://github.com/aryana-haghjoo/specsr-benchmark" target="_blank" rel="noopener">specsr-benchmark on GitHub</a>
         </div>
       </article>
 
