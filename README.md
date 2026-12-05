@@ -15,7 +15,7 @@ edit a page in the GitHub web editor and the change goes live in about a minute.
 | `research.html` | Research themes, figures and key papers |
 | `surveys.html` | Surveys (GOODS, CANDELS, COSMOS, …) and facilities |
 | `pi.html` | Bahram Mobasher: biography, career, honors, centers |
-| `people.html` | Current members, alumni, Ph.D. graduates, former postdocs |
+| `people.html` | Current members and alumni |
 | `publications.html` | Searchable paper list, read from `data/publications.json` |
 | `teaching.html` | Courses, educational programs, outreach |
 | `404.html` | Not-found page |
