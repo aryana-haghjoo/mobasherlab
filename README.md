@@ -14,16 +14,27 @@ edit a page in the GitHub web editor and the change goes live in about a minute.
 | `index.html` | Home |
 | `research.html` | Research themes, figures and key papers |
 | `surveys.html` | Surveys (GOODS, CANDELS, COSMOS, …) and facilities |
-| `pi.html` | Bahram Mobasher: biography, career, honors, centers |
+| `pi.html` | Bahram Mobasher: biography, centers, books, embedded CV |
 | `people.html` | Current members and alumni |
 | `publications.html` | Searchable paper list, read from `data/publications.json` |
-| `teaching.html` | Courses, educational programs, outreach |
+| `teaching.html` | Courses and educational programs |
+| `outreach.html` | Public outreach (ongoing programs; talks, events & media) |
 | `404.html` | Not-found page |
 
 Shared files: `assets/css/main.css` (all styling), `assets/js/main.js` (menu,
 starfield, email buttons, figure zoom), `assets/js/publications.js`.
 
 ## Common edits
+
+**Update Bahram's CV.** Replace `files/CV_Bahram_Mobasher.pdf` with the new
+PDF (keep the file name), then in `pi.html` change the `?v=` value on the three
+CV links to the first 10 characters of `sha1sum files/CV_Bahram_Mobasher.pdf`,
+so browsers don't show a cached old copy. Appointments, education, honors and
+committee service live only in the CV, not on the page.
+
+**Add an outreach activity.** In `outreach.html`, copy one `<li>` line in
+the right list (ongoing programs, or talks/events/media) and edit it; newest
+first.
 
 **Add or update a group member.** In `people.html`, copy an existing
 `<article class="person">` block. The comment at the top of the file explains

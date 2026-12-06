@@ -1161,3 +1161,17 @@ mark { background: rgba(230,181,74,.3); color: inherit; border-radius: 2px; }
   .on-title { font-size: .86rem; }
   .on-sub { display: none; }
 }
+
+/* ---------- CV (PDF embedded on pi.html) ---------- */
+.cv-embed {
+  display: block;
+  width: 100%;
+  height: min(85vh, 1100px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--ink-raised);
+}
+.cv-fallback { padding: 2rem; color: var(--bone-dim); }
+.cv-fallback a { color: var(--gold); border-bottom: 1px solid rgba(230,181,74,.4); }
+.cv-section .cv-link { margin-top: 1.25rem; }
+@media (max-width: 600px) { .cv-embed { height: 70vh; } }

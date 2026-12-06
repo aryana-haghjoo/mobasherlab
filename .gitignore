@@ -1,6 +1,6 @@
 # Private source material (original photos, CVs) — kept locally, never published
 _private/
 *.avif
-CV_*.pdf
+/CV_*.pdf
 .DS_Store
 __pycache__/
