@@ -80,7 +80,7 @@ button { font: inherit; color: inherit; }
 .prose a:hover, .link:hover { border-color: var(--gold-bright); color: #fff; }
 
 /* ---------- Backdrop ----------
-   Fixed full-page Hubble Ultra Deep Field, faded the same way as
+   Fixed full-page Vera C. Rubin Observatory deep field, faded the same way as
    aryana-haghjoo.github.io: image at 65% opacity, a light dark wash,
    a radial vignette, and twinkling stars on top. Content scrolls over it. */
 .cosmic-backdrop {
@@ -96,7 +96,7 @@ button { font: inherit; color: inherit; }
   inset: -5%;
   background-image:
     linear-gradient(180deg, rgba(8,11,18,0.05), rgba(8,11,18,0.15)),
-    url('../img/site/hudf.jpg');
+    url('../img/site/vera-rubin-deepfield.jpg');
   background-size: cover;
   background-position: center;
   opacity: 0.65;
@@ -851,13 +851,13 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .person-pubs a { color: var(--bone-dim); transition: color .2s ease; }
 .person-pubs a:hover { color: var(--gold-bright); }
 
-.pi-mini { display: grid; grid-template-columns: 96px 1fr auto; gap: 1.4rem; align-items: center; }
-.pi-mini img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center 30%; }
+.pi-mini { display: grid; grid-template-columns: 160px 1fr auto; gap: 1.8rem; align-items: center; }
+.pi-mini img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; object-position: center 30%; }
 .pi-mini h3 { font-size: 1.45rem; margin-bottom: .15rem; }
 .pi-mini .card-cta { margin: 0; }
 @media (max-width: 560px) {
-  .pi-mini { grid-template-columns: 72px 1fr; gap: 1rem; }
-  .pi-mini img { width: 72px; height: 72px; }
+  .pi-mini { grid-template-columns: 104px 1fr; gap: 1rem; }
+  .pi-mini img { width: 104px; height: 104px; }
   .pi-mini .card-cta { grid-column: 2; }
 }
 

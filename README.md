@@ -124,8 +124,8 @@ the CV into the published folders.
 
 ## Credits
 
-Site background: the Hubble Ultra Deep Field (ESA/Hubble heic0406a; NASA, ESA,
-S. Beckwith (STScI) and the HUDF Team), which Bahram worked on at STScI. Survey
+Site background: a deep field from the Vera C. Rubin Observatory
+(NOIRLab/NSF/AURA), the same image used on aryana-haghjoo.github.io. Survey
 and research figures are from the group's papers and the survey teams credited
 on each page. This version is a redesign of the earlier group site,
 [srezaeeucr/groupwebsite](https://github.com/srezaeeucr/groupwebsite).
