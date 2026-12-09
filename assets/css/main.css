@@ -797,8 +797,8 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .scope:hover .scope-img img { transform: scale(1.04); }
 .scope figcaption { padding: 1rem 1.2rem 1.1rem; }
 .scope h4 { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; color: var(--bone); margin-bottom: .25rem; }
-.scope-inst { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); }
-.scope-credit { margin-top: .6rem; font-size: .72rem; color: var(--muted); }
+.scope-inst { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold-bright); }
+.scope-credit { margin-top: .6rem; font-size: .72rem; color: var(--bone); }
 .scope-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- People ---------- */
@@ -834,8 +834,8 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .person-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: .9rem; flex: 1; }
 .person-name { font-size: 1.35rem; }
 .person-role { font-size: .88rem; color: var(--gold); margin-top: .15rem; }
-.person-aff { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.person-bio { font-size: .92rem; color: var(--bone-dim); }
+.person-aff { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--bone); }
+.person-bio { font-size: .92rem; color: var(--bone); }
 .person-links { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: auto; padding-top: .4rem; }
 .chip {
   display: inline-flex;
@@ -856,9 +856,9 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .chip svg { width: 13px; height: 13px; flex-shrink: 0; }
 .chip.is-copied { color: var(--ink); background: #7FD6A4; border-color: #7FD6A4; }
 .person-pubs { border-top: 1px solid var(--line); padding-top: .9rem; }
-.person-pubs h4 { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: .45rem; }
+.person-pubs h4 { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-bright); font-weight: 500; margin-bottom: .45rem; }
 .person-pubs li { font-size: .84rem; padding: .25rem 0; }
-.person-pubs a { color: var(--bone-dim); transition: color .2s ease; }
+.person-pubs a { color: var(--bone); transition: color .2s ease; }
 .person-pubs a:hover { color: var(--gold-bright); }
 
 .pi-mini { display: grid; grid-template-columns: 160px 1fr auto; gap: 1.8rem; align-items: center; }
@@ -899,14 +899,14 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
 .mini p { font-size: .84rem; color: var(--bone-dim); }
 
 /* alumni: group role line + compact entries */
-.in-group { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .05em; color: var(--blue); margin-top: .15rem; }
+.in-group { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .05em; color: var(--bone); margin-top: .15rem; }
 .person-body .in-group { margin: 0; }
 .alum-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 @media (max-width: 760px) { .alum-grid { grid-template-columns: 1fr; } }
 .alum { display: flex; gap: 1rem; align-items: flex-start; padding: 1.1rem 1.2rem; background: var(--ink-card); border: 1px solid var(--line); border-radius: var(--radius); }
 .alum h3 { font-size: 1.08rem; }
 .alum-now { font-size: .86rem; color: var(--gold); margin-top: .1rem; }
-.alum-thesis { font-size: .82rem; color: var(--bone-dim); margin-top: .35rem; }
+.alum-thesis { font-size: .82rem; color: var(--bone); margin-top: .35rem; }
 
 /* alumni table */
 .alumni-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
