@@ -6,6 +6,12 @@
     "link": "teaching.html#courses"
   },
   {
+    "date": "2026-11",
+    "kind": "Visitor",
+    "text": "<b>Richard Ellis</b> visited UC Riverside and gave a public talk.",
+    "link": "gallery.html#richard-ellis-2026"
+  },
+  {
     "date": "2026-10-19",
     "kind": "Congratulations",
     "text": "Congratulations to <b>Sogol Sanjaripour</b> on a successful Ph.D. defense!",
@@ -22,6 +28,12 @@
     "kind": "New paper",
     "text": "Haghjoo et al. present a physics-informed AI that sharpens JWST galaxy spectra about tenfold, at the Conference on Physics and AI (Stanford).",
     "link": "https://openreview.net/forum?id=bxTDzKNQmj"
+  },
+  {
+    "date": "2026-06",
+    "kind": "Visitor",
+    "text": "Nobel laureate <b>Adam Riess</b> visited UC Riverside and joined the group at the Mobasher home.",
+    "link": "gallery.html#adam-riess-2026"
   },
   {
     "date": "2026-05-11",
