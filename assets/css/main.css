@@ -1010,6 +1010,7 @@ mark { background: rgba(230,181,74,.3); color: inherit; border-radius: 2px; }
   padding: .95rem 0;
   border-bottom: 1px solid var(--line);
 }
+.course-group { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin: 2rem 0 .2rem; }
 .course-code { font-family: var(--font-mono); font-size: .8rem; color: var(--gold); }
 .course-name { color: var(--bone); }
 .course-level { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: right; }
