@@ -18,6 +18,12 @@
     "link": "https://arxiv.org/abs/2606.25610"
   },
   {
+    "date": "2026-06",
+    "kind": "New paper",
+    "text": "Haghjoo et al. present a physics-informed AI that sharpens JWST galaxy spectra about tenfold, at the Conference on Physics and AI (Stanford).",
+    "link": "files/Haghjoo_2026_PAI_Learning_to_See_Sharper.pdf"
+  },
+  {
     "date": "2026-05-11",
     "kind": "In the news",
     "text": "UCR News features <b>Hossein Hatamnia</b>&rsquo;s COSMOS-Web study, published in ApJ: &ldquo;Astronomers produce most detailed map of the cosmic web.&rdquo;",
