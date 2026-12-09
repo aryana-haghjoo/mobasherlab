@@ -788,8 +788,18 @@ a.ref-chip:hover { color: var(--bone); border-color: var(--gold); }
   .survey:nth-of-type(even) .survey-media { order: 0; }
 }
 
-.facility-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-@media (max-width: 860px) { .facility-grid { grid-template-columns: 1fr; } }
+.scope-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+@media (max-width: 900px) { .scope-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .scope-grid { grid-template-columns: 1fr; } }
+.scope { margin: 0; background: var(--ink-card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.scope-img { aspect-ratio: 3 / 2; overflow: hidden; background: #000; }
+.scope-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.scope:hover .scope-img img { transform: scale(1.04); }
+.scope figcaption { padding: 1rem 1.2rem 1.1rem; }
+.scope h4 { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; color: var(--bone); margin-bottom: .25rem; }
+.scope-inst { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); }
+.scope-credit { margin-top: .6rem; font-size: .72rem; color: var(--muted); }
+.scope-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- People ---------- */
 .group-title {
