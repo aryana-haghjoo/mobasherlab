@@ -1253,4 +1253,5 @@ mark { background: rgba(230,181,74,.3); color: inherit; border-radius: 2px; }
   .photo-card { transform: none !important; }
 }
 
+.prose.story { max-width: 62rem; color: var(--bone); font-size: 1.04rem; line-height: 1.75; }
 .story-sign { font-family: var(--font-display); font-style: italic; color: var(--gold-bright); text-align: right; }
