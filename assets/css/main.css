@@ -287,6 +287,41 @@ h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.25; }
 }
 .hero-inner { max-width: var(--container); width: 100%; margin: 0 auto; padding: 0 var(--gutter); }
 .hero-content { max-width: 700px; }
+@media (min-width: 1100px) {
+  .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 3rem; align-items: center; }
+}
+
+/* ---------- News column (home) & news page ---------- */
+.news-column {
+  background: rgba(8, 11, 18, .72);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--gold);
+  border-radius: 4px;
+  padding: 1.2rem 1.3rem 1rem;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: rise 1s ease .7s both;
+}
+@media (max-width: 1099px) { .news-column { margin-top: 3rem; max-width: 560px; } }
+.news-title {
+  font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; line-height: 1.1;
+  color: var(--bone); padding-bottom: .65rem; margin-bottom: .2rem;
+  border-bottom: 3px double var(--line-strong);
+}
+.news-list { list-style: none; margin: 0; padding: 0; }
+.news-item { border-bottom: 1px solid var(--line); }
+.news-item > a, .news-item > p { display: block; padding: .75rem 0; color: inherit; }
+.news-item > a:hover .news-text { color: var(--gold-bright); }
+.news-meta { display: flex; gap: .6rem; flex-wrap: wrap; align-items: baseline; font-family: var(--font-mono); font-size: .64rem; letter-spacing: .07em; text-transform: uppercase; margin-bottom: .25rem; }
+.news-meta time { color: var(--gold-bright); }
+.news-kind { color: var(--bone); opacity: .85; }
+.news-text { font-size: .88rem; line-height: 1.45; color: var(--bone); transition: color .2s ease; }
+.news-text b { font-weight: 600; }
+.news-all { display: inline-block; margin-top: .8rem; font-family: var(--font-mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-bright); }
+.news-all:hover { color: #fff; }
+.news-page .news-item > a, .news-page .news-item > p { padding: 1.2rem 0; }
+.news-page .news-text { font-size: 1.02rem; }
+.news-page .news-meta { font-size: .7rem; }
 .hero-eyebrow {
   font-family: var(--font-mono);
   font-size: .78rem;

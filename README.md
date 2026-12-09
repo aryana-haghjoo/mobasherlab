@@ -32,6 +32,11 @@ CV links to the first 10 characters of `sha1sum files/CV_Bahram_Mobasher.pdf`,
 so browsers don't show a cached old copy. Appointments, education, honors and
 committee service live only in the CV, not on the page.
 
+**Add news.** Edit `data/news.json` only: add an entry at the top with a
+`date` (`"YYYY-MM-DD"`, or `"YYYY-MM"`), a short `kind` label (`"New paper"`,
+`"Congratulations"`, ...), one sentence of `text` and an optional `link`. The
+home page column shows the newest four; `news.html` shows them all.
+
 **Add an outreach activity.** In `outreach.html`, copy one `<li>` line in
 the right list (ongoing programs, or talks/events/media) and edit it; newest
 first.

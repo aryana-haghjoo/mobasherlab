@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-12-08",
+    "kind": "Teaching",
+    "text": "New course in Winter 2027: <b>AstroSoft</b>, Bahram's course on the software early-career astronomers need for their research.",
+    "link": "teaching.html#courses"
+  },
+  {
+    "date": "2026-10-19",
+    "kind": "Congratulations",
+    "text": "Congratulations to <b>Sogol Sanjaripour</b> on a successful Ph.D. defense!",
+    "link": "people.html#sogol-sanjaripour"
+  },
+  {
+    "date": "2026-06",
+    "kind": "New paper",
+    "text": "Sanjaripour et al. compare image tokenizers for astronomical foundation models, at the Conference on Physics and AI (Stanford).",
+    "link": "https://arxiv.org/abs/2606.25610"
+  },
+  {
+    "date": "2026-05",
+    "kind": "New paper",
+    "text": "Hatamnia et al. trace galaxy evolution in the cosmic web up to z ~ 7 with COSMOS-Web, published in ApJ.",
+    "link": "https://doi.org/10.3847/1538-4357/ae5bac"
+  },
+  {
+    "date": "2026-03",
+    "kind": "New paper",
+    "text": "Haghjoo et al. introduce <b>specsr</b>, a physics-informed AI that super-resolves JWST galaxy spectra, in ApJ.",
+    "link": "https://arxiv.org/abs/2603.18357"
+  },
+  {
+    "date": "2025-09",
+    "kind": "Congratulations",
+    "text": "Congratulations to <b>Sina Taamoli</b> on a successful Ph.D. defense!",
+    "link": "people.html#sina-taamoli"
+  }
+]
