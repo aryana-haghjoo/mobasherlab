@@ -1252,3 +1252,5 @@ mark { background: rgba(230,181,74,.3); color: inherit; border-radius: 2px; }
   .photo-card--wide { grid-column: span 1; }
   .photo-card { transform: none !important; }
 }
+
+.story-sign { font-family: var(--font-display); font-style: italic; color: var(--gold-bright); text-align: right; }
